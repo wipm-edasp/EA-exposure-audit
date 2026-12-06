@@ -20,13 +20,24 @@ results/D3_channel_matrix/  the three-arm table, reported in section 2.7
 results/M1_exposure_matched/ the crossover fit
 ```
 
-Two archives are **not** here, because they are model output rather than code and total 68 MB:
+Three archives are **not** here, because they are model output rather than code and total 70 MB:
 
-- `D4_predictions.tar.gz` — 450 Boltz-2 poses, no-alignment and full-alignment arms, 225 complexes
-- `D4_third_party_poses.tar.gz` — 906 Chai-1 and Protenix poses behind the ranking comparison
+| asset (tag `v1.0.0`) | contents | cases |
+|---|---|---|
+| `D4_boltz2_poses.tar.gz` | Boltz-2, no-alignment and MSA arms | 450 |
+| `D4_chai1_poses.tar.gz` | Chai-1, canonical and ligand-order permutation, plus 6 invariance re-runs | 456 |
+| `D4_protenix_poses.tar.gz` | Protenix, canonical and ligand-order permutation | 450 |
 
-Both are release assets on this page (tag `v1.0.0`), not repository history. Download them, unpack
-beside this repository, and point `D4_ROOT` at the result.
+They are release assets, not repository history. Each unpacks under `runs/`, so
+
+```
+tar -xzf D4_boltz2_poses.tar.gz
+tar -xzf D4_chai1_poses.tar.gz
+tar -xzf D4_protenix_poses.tar.gz
+```
+
+beside a clone gives `runs/out`, `runs/out_msa`, `runs/chai_out` and `runs/protenix_out_msa`, which is
+the layout the scoring scripts walk. Checksums are in the release.
 
 ## Setup
 
