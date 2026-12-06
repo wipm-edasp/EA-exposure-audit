@@ -1,0 +1,2242 @@
+[
+ {
+  "case": "1HQ2_PH2",
+  "acc": "P26281",
+  "dose": 58,
+  "ok": 1,
+  "lig_rmsd": 0.77,
+  "prot_ca_rmsd": 0.76,
+  "ca_plddt": 95.345,
+  "n_ca": 158
+ },
+ {
+  "case": "1KE5_LS1",
+  "acc": "P24941",
+  "dose": 425,
+  "ok": 1,
+  "lig_rmsd": 0.424,
+  "prot_ca_rmsd": 1.23,
+  "ca_plddt": 98.15,
+  "n_ca": 281
+ },
+ {
+  "case": "1L7F_BCZ",
+  "acc": "P03472",
+  "dose": 52,
+  "ok": 1,
+  "lig_rmsd": 0.593,
+  "prot_ca_rmsd": 0.21,
+  "ca_plddt": 98.82,
+  "n_ca": 388
+ },
+ {
+  "case": "1MEH_MOA",
+  "acc": "P50097",
+  "dose": 9,
+  "ok": 0,
+  "lig_rmsd": 6.749,
+  "prot_ca_rmsd": 12.27,
+  "ca_plddt": 48.01,
+  "n_ca": 353
+ },
+ {
+  "case": "1N2V_BDI",
+  "acc": "P28720",
+  "dose": 173,
+  "ok": 1,
+  "lig_rmsd": 1.333,
+  "prot_ca_rmsd": 0.58,
+  "ca_plddt": 96.53999999999999,
+  "n_ca": 372
+ },
+ {
+  "case": "1NAV_IH5",
+  "acc": "P10827",
+  "dose": 8,
+  "ok": 1,
+  "lig_rmsd": 1.25,
+  "prot_ca_rmsd": 3.86,
+  "ca_plddt": 85.02,
+  "n_ca": 253
+ },
+ {
+  "case": "1OPK_P16",
+  "acc": "P00520",
+  "dose": 24,
+  "ok": 0,
+  "lig_rmsd": 3.307,
+  "prot_ca_rmsd": 8.88,
+  "ca_plddt": 88.01,
+  "n_ca": 449
+ },
+ {
+  "case": "1OQ5_CEL",
+  "acc": "P00918",
+  "dose": 936,
+  "ok": 1,
+  "lig_rmsd": 1.071,
+  "prot_ca_rmsd": 0.21,
+  "ca_plddt": 98.95,
+  "n_ca": 256
+ },
+ {
+  "case": "1OWE_675",
+  "acc": "P00749",
+  "dose": 149,
+  "ok": 1,
+  "lig_rmsd": 0.607,
+  "prot_ca_rmsd": 0.32,
+  "ca_plddt": 96.47,
+  "n_ca": 245
+ },
+ {
+  "case": "1P2Y_NCT",
+  "acc": "P00183",
+  "dose": 126,
+  "ok": 0,
+  "lig_rmsd": 7.488,
+  "prot_ca_rmsd": 13.5,
+  "ca_plddt": 46.54,
+  "n_ca": 407
+ },
+ {
+  "case": "1P62_GEO",
+  "acc": "P27707",
+  "dose": 47,
+  "ok": 1,
+  "lig_rmsd": 1.813,
+  "prot_ca_rmsd": 1.82,
+  "ca_plddt": 96.03,
+  "n_ca": 229
+ },
+ {
+  "case": "1PMN_984",
+  "acc": "P53779",
+  "dose": 56,
+  "ok": 1,
+  "lig_rmsd": 0.558,
+  "prot_ca_rmsd": 1.36,
+  "ca_plddt": 97.11,
+  "n_ca": 344
+ },
+ {
+  "case": "1R55_097",
+  "acc": "Q9BZ11",
+  "dose": 2,
+  "ok": 1,
+  "lig_rmsd": 0.323,
+  "prot_ca_rmsd": 0.52,
+  "ca_plddt": 97.31,
+  "n_ca": 203
+ },
+ {
+  "case": "1R58_AO5",
+  "acc": "P50579",
+  "dose": 37,
+  "ok": 1,
+  "lig_rmsd": 1.738,
+  "prot_ca_rmsd": 0.78,
+  "ca_plddt": 95.12,
+  "n_ca": 369
+ },
+ {
+  "case": "1R9O_FLP",
+  "acc": "P11712",
+  "dose": 12,
+  "ok": 0,
+  "lig_rmsd": 17.777,
+  "prot_ca_rmsd": 27.52,
+  "ca_plddt": 36.23,
+  "n_ca": 455
+ },
+ {
+  "case": "1S19_MC9",
+  "acc": "P11473",
+  "dose": 49,
+  "ok": 1,
+  "lig_rmsd": 0.422,
+  "prot_ca_rmsd": 0.3,
+  "ca_plddt": 98.81,
+  "n_ca": 253
+ },
+ {
+  "case": "1S3V_TQD",
+  "acc": "P00374",
+  "dose": 79,
+  "ok": 1,
+  "lig_rmsd": 0.307,
+  "prot_ca_rmsd": 0.6,
+  "ca_plddt": 98.755,
+  "n_ca": 186
+ },
+ {
+  "case": "1SJ0_E4D",
+  "acc": "P03372",
+  "dose": 321,
+  "ok": 1,
+  "lig_rmsd": 0.908,
+  "prot_ca_rmsd": 1.57,
+  "ca_plddt": 97.78,
+  "n_ca": 243
+ },
+ {
+  "case": "1T40_ID5",
+  "acc": "P15121",
+  "dose": 157,
+  "ok": 1,
+  "lig_rmsd": 0.438,
+  "prot_ca_rmsd": 0.36,
+  "ca_plddt": 98.60499999999999,
+  "n_ca": 316
+ },
+ {
+  "case": "1T46_STI",
+  "acc": "P10721",
+  "dose": 29,
+  "ok": 1,
+  "lig_rmsd": 0.49,
+  "prot_ca_rmsd": 1.35,
+  "ca_plddt": 95.52,
+  "n_ca": 297
+ },
+ {
+  "case": "1TOW_CRZ",
+  "acc": "P15090",
+  "dose": 37,
+  "ok": 1,
+  "lig_rmsd": 0.624,
+  "prot_ca_rmsd": 0.35,
+  "ca_plddt": 98.68,
+  "n_ca": 131
+ },
+ {
+  "case": "1UML_FR4",
+  "acc": "P56658",
+  "dose": 17,
+  "ok": 0,
+  "lig_rmsd": 2.183,
+  "prot_ca_rmsd": 0.63,
+  "ca_plddt": 94.39,
+  "n_ca": 349
+ },
+ {
+  "case": "1UOU_CMU",
+  "acc": "P19971",
+  "dose": 4,
+  "ok": 0,
+  "lig_rmsd": 12.062,
+  "prot_ca_rmsd": 16.67,
+  "ca_plddt": 37.245,
+  "n_ca": 438
+ },
+ {
+  "case": "1V48_HA1",
+  "acc": "P55859",
+  "dose": 21,
+  "ok": 1,
+  "lig_rmsd": 0.768,
+  "prot_ca_rmsd": 3.37,
+  "ca_plddt": 97.43,
+  "n_ca": 261
+ },
+ {
+  "case": "1V4S_MRK",
+  "acc": "P35557",
+  "dose": 33,
+  "ok": 0,
+  "lig_rmsd": 4.636,
+  "prot_ca_rmsd": 1.19,
+  "ca_plddt": 93.805,
+  "n_ca": 448
+ },
+ {
+  "case": "1VCJ_IBA",
+  "acc": "P03474",
+  "dose": 7,
+  "ok": 1,
+  "lig_rmsd": 0.467,
+  "prot_ca_rmsd": 0.38,
+  "ca_plddt": 97.73,
+  "n_ca": 389
+ },
+ {
+  "case": "1XOZ_CIA",
+  "acc": "O76074",
+  "dose": 40,
+  "ok": 0,
+  "lig_rmsd": 3.301,
+  "prot_ca_rmsd": 1.41,
+  "ca_plddt": 95.99,
+  "n_ca": 326
+ },
+ {
+  "case": "1Y6B_AAX",
+  "acc": "P35968",
+  "dose": 54,
+  "ok": 1,
+  "lig_rmsd": 1.12,
+  "prot_ca_rmsd": 2.16,
+  "ca_plddt": 97.06,
+  "n_ca": 266
+ },
+ {
+  "case": "1YWR_LI9",
+  "acc": "P47811",
+  "dose": 115,
+  "ok": 1,
+  "lig_rmsd": 0.667,
+  "prot_ca_rmsd": 1.32,
+  "ca_plddt": 96.66499999999999,
+  "n_ca": 338
+ },
+ {
+  "case": "1Z95_198",
+  "acc": "P10275",
+  "dose": 82,
+  "ok": 1,
+  "lig_rmsd": 0.532,
+  "prot_ca_rmsd": 0.47,
+  "ca_plddt": 97.815,
+  "n_ca": 238
+ },
+ {
+  "case": "2BR1_PFP",
+  "acc": "O14757",
+  "dose": 149,
+  "ok": 1,
+  "lig_rmsd": 0.65,
+  "prot_ca_rmsd": 0.7,
+  "ca_plddt": 98.82,
+  "n_ca": 272
+ },
+ {
+  "case": "2BSM_BSM",
+  "acc": "P07900",
+  "dose": 311,
+  "ok": 1,
+  "lig_rmsd": 0.32,
+  "prot_ca_rmsd": 0.91,
+  "ca_plddt": 98.6,
+  "n_ca": 208
+ },
+ {
+  "case": "5S8I_2LY",
+  "acc": "Q8WWQ0",
+  "dose": 106,
+  "ok": 0,
+  "lig_rmsd": 5.156,
+  "prot_ca_rmsd": 3.22,
+  "ca_plddt": 90.65,
+  "n_ca": 115
+ },
+ {
+  "case": "5SAK_ZRY",
+  "acc": "P11838",
+  "dose": 740,
+  "ok": 0,
+  "lig_rmsd": 4.69,
+  "prot_ca_rmsd": 0.49,
+  "ca_plddt": 98.94,
+  "n_ca": 330
+ },
+ {
+  "case": "5SB2_1K2",
+  "acc": "Q08345",
+  "dose": 23,
+  "ok": 1,
+  "lig_rmsd": 0.923,
+  "prot_ca_rmsd": 2.05,
+  "ca_plddt": 96.22999999999999,
+  "n_ca": 286
+ },
+ {
+  "case": "5SD5_HWI",
+  "acc": "P9WNX1",
+  "dose": 31,
+  "ok": 1,
+  "lig_rmsd": 0.71,
+  "prot_ca_rmsd": 0.9,
+  "ca_plddt": 97.655,
+  "n_ca": 166
+ },
+ {
+  "case": "5SIS_JSM",
+  "acc": "Q9Y233",
+  "dose": 97,
+  "ok": 1,
+  "lig_rmsd": 0.945,
+  "prot_ca_rmsd": 1.02,
+  "ca_plddt": 97.89,
+  "n_ca": 315
+ },
+ {
+  "case": "6M2B_EZO",
+  "acc": "Q02127",
+  "dose": 79,
+  "ok": 1,
+  "lig_rmsd": 1.217,
+  "prot_ca_rmsd": 0.3,
+  "ca_plddt": 98.51,
+  "n_ca": 365
+ },
+ {
+  "case": "6M73_FNR",
+  "acc": "I6SYK8",
+  "dose": 2,
+  "ok": 0,
+  "lig_rmsd": 9.914,
+  "prot_ca_rmsd": 17.89,
+  "ca_plddt": 40.480000000000004,
+  "n_ca": 364
+ },
+ {
+  "case": "6T88_MWQ",
+  "acc": "Q8CVD0",
+  "dose": 4,
+  "ok": 0,
+  "lig_rmsd": 9.987,
+  "prot_ca_rmsd": 19.58,
+  "ca_plddt": 34.019999999999996,
+  "n_ca": 454
+ },
+ {
+  "case": "6TW7_NZB",
+  "acc": "Q4Q5S8",
+  "dose": 0,
+  "ok": 1,
+  "lig_rmsd": 1.696,
+  "prot_ca_rmsd": 0.87,
+  "ca_plddt": 97.3,
+  "n_ca": 411
+ },
+ {
+  "case": "6WTN_RXT",
+  "acc": "O60674",
+  "dose": 118,
+  "ok": 1,
+  "lig_rmsd": 0.504,
+  "prot_ca_rmsd": 1.66,
+  "ca_plddt": 97.82,
+  "n_ca": 285
+ },
+ {
+  "case": "6X8D_ARA",
+  "acc": "A1YIY3",
+  "dose": 24,
+  "ok": 1,
+  "lig_rmsd": 1.847,
+  "prot_ca_rmsd": 0.58,
+  "ca_plddt": 88.8,
+  "n_ca": 180
+ },
+ {
+  "case": "6XBO_5MC",
+  "acc": "Q61420",
+  "dose": 4,
+  "ok": 0,
+  "lig_rmsd": 4.827,
+  "prot_ca_rmsd": 22.48,
+  "ca_plddt": 46.47,
+  "n_ca": 319
+ },
+ {
+  "case": "6XCT_478",
+  "acc": "P00791",
+  "dose": 12,
+  "ok": 1,
+  "lig_rmsd": 1.651,
+  "prot_ca_rmsd": 6.39,
+  "ca_plddt": 85.865,
+  "n_ca": 322
+ },
+ {
+  "case": "6XG5_TOP",
+  "acc": "P0ABQ4",
+  "dose": 104,
+  "ok": 1,
+  "lig_rmsd": 0.682,
+  "prot_ca_rmsd": 0.98,
+  "ca_plddt": 97.21,
+  "n_ca": 159
+ },
+ {
+  "case": "6XM9_V55",
+  "acc": "A0ABR6NDA2",
+  "dose": 0,
+  "ok": 0,
+  "lig_rmsd": 2.821,
+  "prot_ca_rmsd": 14.24,
+  "ca_plddt": 35.55,
+  "n_ca": 479
+ },
+ {
+  "case": "6XUM_30L",
+  "acc": "P15121",
+  "dose": 157,
+  "ok": 1,
+  "lig_rmsd": 0.747,
+  "prot_ca_rmsd": 0.37,
+  "ca_plddt": 98.88,
+  "n_ca": 316
+ },
+ {
+  "case": "6Y7L_QMG",
+  "acc": "Q9H8M2",
+  "dose": 46,
+  "ok": 1,
+  "lig_rmsd": 1.34,
+  "prot_ca_rmsd": 0.71,
+  "ca_plddt": 98.27,
+  "n_ca": 113
+ },
+ {
+  "case": "6YDY_K73",
+  "acc": "P00760",
+  "dose": 548,
+  "ok": 1,
+  "lig_rmsd": 0.332,
+  "prot_ca_rmsd": 0.23,
+  "ca_plddt": 98.92,
+  "n_ca": 223
+ },
+ {
+  "case": "6YMS_OZH",
+  "acc": "P43133",
+  "dose": 15,
+  "ok": 0,
+  "lig_rmsd": 2.262,
+  "prot_ca_rmsd": 0.31,
+  "ca_plddt": 98.92,
+  "n_ca": 316
+ },
+ {
+  "case": "6YQW_82I",
+  "acc": "Q9H8M2",
+  "dose": 46,
+  "ok": 1,
+  "lig_rmsd": 0.211,
+  "prot_ca_rmsd": 0.26,
+  "ca_plddt": 98.96,
+  "n_ca": 101
+ },
+ {
+  "case": "6Z0R_Q4H",
+  "acc": "B1MHW4",
+  "dose": 13,
+  "ok": 0,
+  "lig_rmsd": 17.552,
+  "prot_ca_rmsd": 18.18,
+  "ca_plddt": 37.28,
+  "n_ca": 295
+ },
+ {
+  "case": "6Z1C_7EY",
+  "acc": "Q08467",
+  "dose": 5,
+  "ok": 1,
+  "lig_rmsd": 0.463,
+  "prot_ca_rmsd": 0.91,
+  "ca_plddt": 97.6,
+  "n_ca": 331
+ },
+ {
+  "case": "6Z5Z_BDF",
+  "acc": "A0A0S4TLR1",
+  "dose": 33,
+  "ok": 1,
+  "lig_rmsd": 0.434,
+  "prot_ca_rmsd": 0.32,
+  "ca_plddt": 98.555,
+  "n_ca": 88
+ },
+ {
+  "case": "6ZAE_ACV",
+  "acc": "P05326",
+  "dose": 54,
+  "ok": 1,
+  "lig_rmsd": 1.553,
+  "prot_ca_rmsd": 0.43,
+  "ca_plddt": 98.505,
+  "n_ca": 328
+ },
+ {
+  "case": "6ZCY_QF8",
+  "acc": "P43405",
+  "dose": 80,
+  "ok": 1,
+  "lig_rmsd": 0.373,
+  "prot_ca_rmsd": 0.88,
+  "ca_plddt": 98.27,
+  "n_ca": 265
+ },
+ {
+  "case": "6ZPB_3D1",
+  "acc": "A0A8I3AZS8",
+  "dose": 3,
+  "ok": 0,
+  "lig_rmsd": 2.981,
+  "prot_ca_rmsd": 5.97,
+  "ca_plddt": 75.87,
+  "n_ca": 173
+ },
+ {
+  "case": "6ZR8_QOZ",
+  "acc": "P00918",
+  "dose": 936,
+  "ok": 0,
+  "lig_rmsd": 7.716,
+  "prot_ca_rmsd": 0.25,
+  "ca_plddt": 98.98,
+  "n_ca": 260
+ },
+ {
+  "case": "6ZT2_QPK",
+  "acc": "Q9BPX1",
+  "dose": 31,
+  "ok": 0,
+  "lig_rmsd": 10.985,
+  "prot_ca_rmsd": 7.88,
+  "ca_plddt": 91.63,
+  "n_ca": 252
+ },
+ {
+  "case": "6ZX3_QRZ",
+  "acc": "P11172",
+  "dose": 38,
+  "ok": 0,
+  "lig_rmsd": 8.43,
+  "prot_ca_rmsd": 11.6,
+  "ca_plddt": 40.77,
+  "n_ca": 257
+ },
+ {
+  "case": "6ZXQ_IMO",
+  "acc": "P56137",
+  "dose": 1,
+  "ok": 0,
+  "lig_rmsd": 8.574,
+  "prot_ca_rmsd": 14.2,
+  "ca_plddt": 31.945,
+  "n_ca": 410
+ },
+ {
+  "case": "7AKL_RK5",
+  "acc": "Q13627",
+  "dose": 71,
+  "ok": 1,
+  "lig_rmsd": 0.341,
+  "prot_ca_rmsd": 0.99,
+  "ca_plddt": 97.91,
+  "n_ca": 329
+ },
+ {
+  "case": "7AS1_21G",
+  "acc": "C3W5X5",
+  "dose": 4,
+  "ok": 0,
+  "lig_rmsd": 20.747,
+  "prot_ca_rmsd": 15.31,
+  "ca_plddt": 58.885000000000005,
+  "n_ca": 162
+ },
+ {
+  "case": "7B0E_C2E",
+  "acc": "Q9A5E6",
+  "dose": 1,
+  "ok": 0,
+  "lig_rmsd": 10.785,
+  "prot_ca_rmsd": 13.07,
+  "ca_plddt": 56.03,
+  "n_ca": 270
+ },
+ {
+  "case": "7BA0_T5H",
+  "acc": "Q13451",
+  "dose": 59,
+  "ok": 1,
+  "lig_rmsd": 0.787,
+  "prot_ca_rmsd": 1.51,
+  "ca_plddt": 95.19999999999999,
+  "n_ca": 128
+ },
+ {
+  "case": "7BCP_GCO",
+  "acc": "R4JTF7",
+  "dose": 5,
+  "ok": 0,
+  "lig_rmsd": 4.111,
+  "prot_ca_rmsd": 13.44,
+  "ca_plddt": 38.245000000000005,
+  "n_ca": 310
+ },
+ {
+  "case": "7BHX_TO5",
+  "acc": "P31153",
+  "dose": 31,
+  "ok": 0,
+  "lig_rmsd": 28.762,
+  "prot_ca_rmsd": 8.22,
+  "ca_plddt": 76.84,
+  "n_ca": 380
+ },
+ {
+  "case": "7BJ6_TVK",
+  "acc": "Q00987",
+  "dose": 122,
+  "ok": 1,
+  "lig_rmsd": 0.258,
+  "prot_ca_rmsd": 0.34,
+  "ca_plddt": 98.03,
+  "n_ca": 92
+ },
+ {
+  "case": "7BJJ_TVW",
+  "acc": "O14757",
+  "dose": 149,
+  "ok": 1,
+  "lig_rmsd": 0.194,
+  "prot_ca_rmsd": 0.55,
+  "ca_plddt": 98.79,
+  "n_ca": 260
+ },
+ {
+  "case": "7BLA_WCS",
+  "acc": "Q9UIF9",
+  "dose": 24,
+  "ok": 1,
+  "lig_rmsd": 1.105,
+  "prot_ca_rmsd": 0.75,
+  "ca_plddt": 98.81,
+  "n_ca": 102
+ },
+ {
+  "case": "7BLG_GAL",
+  "acc": "Q8A3D9",
+  "dose": 0,
+  "ok": 0,
+  "lig_rmsd": 5.621,
+  "prot_ca_rmsd": 2.8,
+  "ca_plddt": 86.655,
+  "n_ca": 142
+ },
+ {
+  "case": "7BTT_F8R",
+  "acc": "Q9UM73",
+  "dose": 66,
+  "ok": 1,
+  "lig_rmsd": 0.626,
+  "prot_ca_rmsd": 0.63,
+  "ca_plddt": 98.72,
+  "n_ca": 304
+ },
+ {
+  "case": "7C6P_SQH",
+  "acc": "O60885",
+  "dose": 439,
+  "ok": 0,
+  "lig_rmsd": 2.269,
+  "prot_ca_rmsd": 0.39,
+  "ca_plddt": 98.88,
+  "n_ca": 105
+ },
+ {
+  "case": "7CL8_TES",
+  "acc": "Q82GL5",
+  "dose": 4,
+  "ok": 0,
+  "lig_rmsd": 6.018,
+  "prot_ca_rmsd": 15.38,
+  "ca_plddt": 39.33,
+  "n_ca": 400
+ },
+ {
+  "case": "7CTM_BDP",
+  "acc": "Q9WZL1",
+  "dose": 7,
+  "ok": 0,
+  "lig_rmsd": 5.513,
+  "prot_ca_rmsd": 24.64,
+  "ca_plddt": 37.295,
+  "n_ca": 468
+ },
+ {
+  "case": "7D8Q_GZF",
+  "acc": "Q7A4T2",
+  "dose": 4,
+  "ok": 0,
+  "lig_rmsd": 15.09,
+  "prot_ca_rmsd": 18.15,
+  "ca_plddt": 44.58,
+  "n_ca": 174
+ },
+ {
+  "case": "7D9L_GSF",
+  "acc": "P0AC59",
+  "dose": 3,
+  "ok": 0,
+  "lig_rmsd": 11.456,
+  "prot_ca_rmsd": 16.74,
+  "ca_plddt": 39.58,
+  "n_ca": 215
+ },
+ {
+  "case": "7DIN_MPO",
+  "acc": "Q9NLB2",
+  "dose": 0,
+  "ok": 0,
+  "lig_rmsd": 8.952,
+  "prot_ca_rmsd": 11.56,
+  "ca_plddt": 84.225,
+  "n_ca": 106
+ },
+ {
+  "case": "7E2S_BLA",
+  "acc": "P72583",
+  "dose": 6,
+  "ok": 0,
+  "lig_rmsd": 17.301,
+  "prot_ca_rmsd": 17.7,
+  "ca_plddt": 35.23,
+  "n_ca": 233
+ },
+ {
+  "case": "7ELT_TYM",
+  "acc": "P9WFT3",
+  "dose": 0,
+  "ok": 0,
+  "lig_rmsd": 14.652,
+  "prot_ca_rmsd": 15.15,
+  "ca_plddt": 33.754999999999995,
+  "n_ca": 330
+ },
+ {
+  "case": "7EN7_J79",
+  "acc": "P77245",
+  "dose": 0,
+  "ok": 0,
+  "lig_rmsd": 7.814,
+  "prot_ca_rmsd": 15.06,
+  "ca_plddt": 48.16,
+  "n_ca": 191
+ },
+ {
+  "case": "7EPV_FDA",
+  "acc": "A0A3T0V9Y5",
+  "dose": 0,
+  "ok": 0,
+  "lig_rmsd": 7.769,
+  "prot_ca_rmsd": 14.45,
+  "ca_plddt": 46.83,
+  "n_ca": 369
+ },
+ {
+  "case": "7ES1_UDP",
+  "acc": "Q0DPB7",
+  "dose": 0,
+  "ok": 0,
+  "lig_rmsd": 5.527,
+  "prot_ca_rmsd": 5.67,
+  "ca_plddt": 48.485,
+  "n_ca": 408
+ },
+ {
+  "case": "7F51_BA7",
+  "acc": "P53686",
+  "dose": 10,
+  "ok": 0,
+  "lig_rmsd": 13.092,
+  "prot_ca_rmsd": 17.62,
+  "ca_plddt": 48.51,
+  "n_ca": 287
+ },
+ {
+  "case": "7F5D_EUO",
+  "acc": "Q12830",
+  "dose": 28,
+  "ok": 1,
+  "lig_rmsd": 1.833,
+  "prot_ca_rmsd": 0.33,
+  "ca_plddt": 98.67,
+  "n_ca": 108
+ },
+ {
+  "case": "7F8T_FAD",
+  "acc": "Q8PYK9",
+  "dose": 8,
+  "ok": 0,
+  "lig_rmsd": 14.263,
+  "prot_ca_rmsd": 21.3,
+  "ca_plddt": 39.135,
+  "n_ca": 458
+ },
+ {
+  "case": "7JG0_GAR",
+  "acc": "P22102",
+  "dose": 32,
+  "ok": 1,
+  "lig_rmsd": 0.775,
+  "prot_ca_rmsd": 0.59,
+  "ca_plddt": 89.495,
+  "n_ca": 200
+ },
+ {
+  "case": "7JGW_V9S",
+  "acc": "Q07817",
+  "dose": 96,
+  "ok": 0,
+  "lig_rmsd": 3.604,
+  "prot_ca_rmsd": 8.67,
+  "ca_plddt": 94.46,
+  "n_ca": 145
+ },
+ {
+  "case": "7JMV_4NC",
+  "acc": "A0A175WC91",
+  "dose": 0,
+  "ok": 0,
+  "lig_rmsd": 8.9,
+  "prot_ca_rmsd": 16.06,
+  "ca_plddt": 36.2,
+  "n_ca": 223
+ },
+ {
+  "case": "7JNB_A2G",
+  "acc": "A0A0H2YN38",
+  "dose": 11,
+  "ok": 0,
+  "lig_rmsd": 22.02,
+  "prot_ca_rmsd": 16.58,
+  "ca_plddt": 67.08,
+  "n_ca": 395
+ },
+ {
+  "case": "7JXX_VP7",
+  "acc": "Q5TCY1",
+  "dose": 7,
+  "ok": 1,
+  "lig_rmsd": 0.48,
+  "prot_ca_rmsd": 2.65,
+  "ca_plddt": 97.03999999999999,
+  "n_ca": 288
+ },
+ {
+  "case": "7KFO_IAC",
+  "acc": "C5CSP2",
+  "dose": 0,
+  "ok": 0,
+  "lig_rmsd": 4.291,
+  "prot_ca_rmsd": 5.87,
+  "ca_plddt": 94.92500000000001,
+  "n_ca": 134
+ },
+ {
+  "case": "7KLX_WOV",
+  "acc": "P18031",
+  "dose": 282,
+  "ok": 0,
+  "lig_rmsd": 28.377,
+  "prot_ca_rmsd": 0.84,
+  "ca_plddt": 98.12,
+  "n_ca": 278
+ },
+ {
+  "case": "7L5F_XNG",
+  "acc": "P0CJ63",
+  "dose": 8,
+  "ok": 0,
+  "lig_rmsd": 5.846,
+  "prot_ca_rmsd": 1.76,
+  "ca_plddt": 78.145,
+  "n_ca": 250
+ },
+ {
+  "case": "7L6D_BMF",
+  "acc": "P25440",
+  "dose": 122,
+  "ok": 1,
+  "lig_rmsd": 0.401,
+  "prot_ca_rmsd": 0.43,
+  "ca_plddt": 98.95,
+  "n_ca": 110
+ },
+ {
+  "case": "7L81_UD4",
+  "acc": "Q1QD33",
+  "dose": 4,
+  "ok": 0,
+  "lig_rmsd": 17.669,
+  "prot_ca_rmsd": 13.24,
+  "ca_plddt": 73.94,
+  "n_ca": 216
+ },
+ {
+  "case": "7LB3_XXS",
+  "acc": "P21675",
+  "dose": 47,
+  "ok": 0,
+  "lig_rmsd": 2.336,
+  "prot_ca_rmsd": 0.4,
+  "ca_plddt": 98.49,
+  "n_ca": 137
+ },
+ {
+  "case": "7LCU_XTA",
+  "acc": "P09958",
+  "dose": 30,
+  "ok": 0,
+  "lig_rmsd": 8.157,
+  "prot_ca_rmsd": 0.61,
+  "ca_plddt": 97.765,
+  "n_ca": 470
+ },
+ {
+  "case": "7LOE_Y84",
+  "acc": "P00720",
+  "dose": 729,
+  "ok": 1,
+  "lig_rmsd": 1.422,
+  "prot_ca_rmsd": 0.44,
+  "ca_plddt": 98.79,
+  "n_ca": 163
+ },
+ {
+  "case": "7LT0_ONJ",
+  "acc": "P07900",
+  "dose": 311,
+  "ok": 1,
+  "lig_rmsd": 0.528,
+  "prot_ca_rmsd": 0.32,
+  "ca_plddt": 98.09,
+  "n_ca": 208
+ },
+ {
+  "case": "7LZD_YHY",
+  "acc": "Q9BYW2",
+  "dose": 24,
+  "ok": 0,
+  "lig_rmsd": 2.345,
+  "prot_ca_rmsd": 6.23,
+  "ca_plddt": 73.12,
+  "n_ca": 237
+ },
+ {
+  "case": "7LZQ_YJV",
+  "acc": "P41182",
+  "dose": 52,
+  "ok": 0,
+  "lig_rmsd": 4.972,
+  "prot_ca_rmsd": 3.13,
+  "ca_plddt": 96.55,
+  "n_ca": 128
+ },
+ {
+  "case": "7MGT_ZD4",
+  "acc": "O83774",
+  "dose": 8,
+  "ok": 0,
+  "lig_rmsd": 13.125,
+  "prot_ca_rmsd": 16.8,
+  "ca_plddt": 30.78,
+  "n_ca": 319
+ },
+ {
+  "case": "7MY1_IPE",
+  "acc": "P72683",
+  "dose": 0,
+  "ok": 0,
+  "lig_rmsd": 6.644,
+  "prot_ca_rmsd": 11.45,
+  "ca_plddt": 59.64,
+  "n_ca": 280
+ },
+ {
+  "case": "7MZS_GLA",
+  "acc": "A0A2X2BLR9",
+  "dose": 0,
+  "ok": 1,
+  "lig_rmsd": 1.579,
+  "prot_ca_rmsd": 0.74,
+  "ca_plddt": 97.455,
+  "n_ca": 190
+ },
+ {
+  "case": "7N03_ZRP",
+  "acc": "P36639",
+  "dose": 87,
+  "ok": 1,
+  "lig_rmsd": 1.942,
+  "prot_ca_rmsd": 0.47,
+  "ca_plddt": 97.64,
+  "n_ca": 154
+ },
+ {
+  "case": "7N4W_P4V",
+  "acc": "A0A0F6AY66",
+  "dose": 8,
+  "ok": 0,
+  "lig_rmsd": 10.642,
+  "prot_ca_rmsd": 17.35,
+  "ca_plddt": 80.07,
+  "n_ca": 183
+ },
+ {
+  "case": "7N6F_0I1",
+  "acc": "Q9Y6A2",
+  "dose": 12,
+  "ok": 0,
+  "lig_rmsd": 9.664,
+  "prot_ca_rmsd": 20.59,
+  "ca_plddt": 41.96,
+  "n_ca": 435
+ },
+ {
+  "case": "7N7H_CTP",
+  "acc": "A7RNF3",
+  "dose": 1,
+  "ok": 0,
+  "lig_rmsd": 12.687,
+  "prot_ca_rmsd": 8.87,
+  "ca_plddt": 37.35,
+  "n_ca": 289
+ },
+ {
+  "case": "7NA4_1I9",
+  "acc": "Q00987",
+  "dose": 122,
+  "ok": 1,
+  "lig_rmsd": 0.592,
+  "prot_ca_rmsd": 0.91,
+  "ca_plddt": 97.47999999999999,
+  "n_ca": 96
+ },
+ {
+  "case": "7NB4_U6Q",
+  "acc": "Q07820",
+  "dose": 109,
+  "ok": 1,
+  "lig_rmsd": 0.661,
+  "prot_ca_rmsd": 1.04,
+  "ca_plddt": 97.7,
+  "n_ca": 151
+ },
+ {
+  "case": "7NF3_4LU",
+  "acc": "A2QHE5",
+  "dose": 40,
+  "ok": 0,
+  "lig_rmsd": 5.585,
+  "prot_ca_rmsd": 16.13,
+  "ca_plddt": 58.915,
+  "n_ca": 498
+ },
+ {
+  "case": "7NGW_UAW",
+  "acc": "P9WMC1",
+  "dose": 72,
+  "ok": 0,
+  "lig_rmsd": 2.349,
+  "prot_ca_rmsd": 0.28,
+  "ca_plddt": 98.43,
+  "n_ca": 193
+ },
+ {
+  "case": "7NP6_UK8",
+  "acc": "P51449",
+  "dose": 144,
+  "ok": 1,
+  "lig_rmsd": 0.395,
+  "prot_ca_rmsd": 0.42,
+  "ca_plddt": 98.235,
+  "n_ca": 242
+ },
+ {
+  "case": "7NPL_UKZ",
+  "acc": "P01009",
+  "dose": 36,
+  "ok": 0,
+  "lig_rmsd": 13.239,
+  "prot_ca_rmsd": 4.25,
+  "ca_plddt": 89.63,
+  "n_ca": 357
+ },
+ {
+  "case": "7NR8_UOE",
+  "acc": "P28482",
+  "dose": 112,
+  "ok": 1,
+  "lig_rmsd": 0.515,
+  "prot_ca_rmsd": 0.45,
+  "ca_plddt": 98.27,
+  "n_ca": 345
+ },
+ {
+  "case": "7NTG_F6R",
+  "acc": "Q6MPU9",
+  "dose": 3,
+  "ok": 0,
+  "lig_rmsd": 10.497,
+  "prot_ca_rmsd": 19.55,
+  "ca_plddt": 36.25,
+  "n_ca": 402
+ },
+ {
+  "case": "7O1T_5X8",
+  "acc": "Q9X0Z6",
+  "dose": 25,
+  "ok": 1,
+  "lig_rmsd": 1.051,
+  "prot_ca_rmsd": 2.63,
+  "ca_plddt": 91.77,
+  "n_ca": 357
+ },
+ {
+  "case": "7OCB_V88",
+  "acc": "Q9Y657",
+  "dose": 15,
+  "ok": 0,
+  "lig_rmsd": 3.373,
+  "prot_ca_rmsd": 5.25,
+  "ca_plddt": 88.93,
+  "n_ca": 197
+ },
+ {
+  "case": "7ODX_DGP",
+  "acc": "A0A7U3TBV6",
+  "dose": 1,
+  "ok": 0,
+  "lig_rmsd": 9.527,
+  "prot_ca_rmsd": 14.83,
+  "ca_plddt": 33.7,
+  "n_ca": 350
+ },
+ {
+  "case": "7OEO_V9Z",
+  "acc": "O60885",
+  "dose": 439,
+  "ok": 1,
+  "lig_rmsd": 0.712,
+  "prot_ca_rmsd": 0.29,
+  "ca_plddt": 98.76,
+  "n_ca": 111
+ },
+ {
+  "case": "7OFF_VCB",
+  "acc": "Q9Z2X8",
+  "dose": 36,
+  "ok": 1,
+  "lig_rmsd": 1.013,
+  "prot_ca_rmsd": 0.79,
+  "ca_plddt": 98.93,
+  "n_ca": 291
+ },
+ {
+  "case": "7OKC_VFE",
+  "acc": "C3TPH2",
+  "dose": 0,
+  "ok": 0,
+  "lig_rmsd": 10.804,
+  "prot_ca_rmsd": 14.1,
+  "ca_plddt": 85.16999999999999,
+  "n_ca": 264
+ },
+ {
+  "case": "7OLT_58J",
+  "acc": "Q5AR53",
+  "dose": 16,
+  "ok": 0,
+  "lig_rmsd": 7.681,
+  "prot_ca_rmsd": 22.87,
+  "ca_plddt": 46.765,
+  "n_ca": 288
+ },
+ {
+  "case": "7OMJ_GCP",
+  "acc": "Q2FZ89",
+  "dose": 15,
+  "ok": 1,
+  "lig_rmsd": 1.529,
+  "prot_ca_rmsd": 1.46,
+  "ca_plddt": 93.68,
+  "n_ca": 308
+ },
+ {
+  "case": "7OMX_CNA",
+  "acc": "A0A0B0SG80",
+  "dose": 6,
+  "ok": 0,
+  "lig_rmsd": 9.092,
+  "prot_ca_rmsd": 19.83,
+  "ca_plddt": 55.345,
+  "n_ca": 196
+ },
+ {
+  "case": "7ORW_7WA",
+  "acc": "P0DTD1",
+  "dose": 845,
+  "ok": 0,
+  "lig_rmsd": 24.224,
+  "prot_ca_rmsd": 15.5,
+  "ca_plddt": 71.725,
+  "n_ca": 124
+ },
+ {
+  "case": "7OZC_G6S",
+  "acc": "Q8A346",
+  "dose": 0,
+  "ok": 0,
+  "lig_rmsd": 3.225,
+  "prot_ca_rmsd": 17.04,
+  "ca_plddt": 32.86,
+  "n_ca": 485
+ },
+ {
+  "case": "7P2W_4QR",
+  "acc": "P0AES6",
+  "dose": 45,
+  "ok": 0,
+  "lig_rmsd": 2.952,
+  "prot_ca_rmsd": 2.89,
+  "ca_plddt": 92.995,
+  "n_ca": 204
+ },
+ {
+  "case": "7P4V_DAT",
+  "acc": "A0A8M0FGU9",
+  "dose": 0,
+  "ok": 0,
+  "lig_rmsd": 7.109,
+  "prot_ca_rmsd": 12.71,
+  "ca_plddt": 68.58,
+  "n_ca": 113
+ },
+ {
+  "case": "7P5T_5YG",
+  "acc": "P9WPL5",
+  "dose": 1,
+  "ok": 0,
+  "lig_rmsd": 8.657,
+  "prot_ca_rmsd": 22.86,
+  "ca_plddt": 31.85,
+  "n_ca": 396
+ },
+ {
+  "case": "7P85_5ZG",
+  "acc": "P0A434",
+  "dose": 43,
+  "ok": 0,
+  "lig_rmsd": 3.891,
+  "prot_ca_rmsd": 9.71,
+  "ca_plddt": 54.95,
+  "n_ca": 335
+ },
+ {
+  "case": "7PGX_FMN",
+  "acc": "O49003",
+  "dose": 14,
+  "ok": 0,
+  "lig_rmsd": 3.153,
+  "prot_ca_rmsd": 8.81,
+  "ca_plddt": 63.754999999999995,
+  "n_ca": 146
+ },
+ {
+  "case": "7PL1_SFG",
+  "acc": "Q9UBP6",
+  "dose": 3,
+  "ok": 1,
+  "lig_rmsd": 1.092,
+  "prot_ca_rmsd": 3.56,
+  "ca_plddt": 73.11,
+  "n_ca": 210
+ },
+ {
+  "case": "7PRM_81I",
+  "acc": "Q99685",
+  "dose": 12,
+  "ok": 1,
+  "lig_rmsd": 1.065,
+  "prot_ca_rmsd": 1.76,
+  "ca_plddt": 97.39,
+  "n_ca": 295
+ },
+ {
+  "case": "7Q19_DSM",
+  "acc": "P02754",
+  "dose": 85,
+  "ok": 0,
+  "lig_rmsd": 14.388,
+  "prot_ca_rmsd": 7.46,
+  "ca_plddt": 64.89,
+  "n_ca": 158
+ },
+ {
+  "case": "7Q2B_M6H",
+  "acc": "Q79FX8",
+  "dose": 5,
+  "ok": 0,
+  "lig_rmsd": 4.2,
+  "prot_ca_rmsd": 6.37,
+  "ca_plddt": 75.93,
+  "n_ca": 283
+ },
+ {
+  "case": "7QGP_DJ8",
+  "acc": "O94804",
+  "dose": 13,
+  "ok": 1,
+  "lig_rmsd": 1.197,
+  "prot_ca_rmsd": 2.56,
+  "ca_plddt": 93.96000000000001,
+  "n_ca": 288
+ },
+ {
+  "case": "7QK0_EBL",
+  "acc": "P41182",
+  "dose": 52,
+  "ok": 0,
+  "lig_rmsd": 4.507,
+  "prot_ca_rmsd": 9.73,
+  "ca_plddt": 90.89,
+  "n_ca": 131
+ },
+ {
+  "case": "7QPP_VDX",
+  "acc": "P11473",
+  "dose": 49,
+  "ok": 1,
+  "lig_rmsd": 0.185,
+  "prot_ca_rmsd": 0.29,
+  "ca_plddt": 98.63,
+  "n_ca": 255
+ },
+ {
+  "case": "7R59_I5F",
+  "acc": "Q9UGN5",
+  "dose": 15,
+  "ok": 0,
+  "lig_rmsd": 8.105,
+  "prot_ca_rmsd": 20.9,
+  "ca_plddt": 37.1,
+  "n_ca": 347
+ },
+ {
+  "case": "7R7R_AWJ",
+  "acc": "Q9UM73",
+  "dose": 66,
+  "ok": 1,
+  "lig_rmsd": 0.477,
+  "prot_ca_rmsd": 1.45,
+  "ca_plddt": 98.07,
+  "n_ca": 291
+ },
+ {
+  "case": "7RC3_SAH",
+  "acc": "A0A2S0PEL5",
+  "dose": 0,
+  "ok": 1,
+  "lig_rmsd": 1.344,
+  "prot_ca_rmsd": 13.28,
+  "ca_plddt": 51.46,
+  "n_ca": 375
+ },
+ {
+  "case": "7REE_4LY",
+  "acc": "O60674",
+  "dose": 118,
+  "ok": 1,
+  "lig_rmsd": 0.495,
+  "prot_ca_rmsd": 0.97,
+  "ca_plddt": 97.305,
+  "n_ca": 290
+ },
+ {
+  "case": "7RH3_59O",
+  "acc": "P17931",
+  "dose": 96,
+  "ok": 1,
+  "lig_rmsd": 0.572,
+  "prot_ca_rmsd": 0.18,
+  "ca_plddt": 98.99,
+  "n_ca": 138
+ },
+ {
+  "case": "7RH8_UTP",
+  "acc": "Q59QT3",
+  "dose": 0,
+  "ok": 0,
+  "lig_rmsd": 25.708,
+  "prot_ca_rmsd": 15.79,
+  "ca_plddt": 52.24,
+  "n_ca": 212
+ },
+ {
+  "case": "7RKW_5TV",
+  "acc": "A0A2H4A2U9",
+  "dose": 5,
+  "ok": 0,
+  "lig_rmsd": 8.538,
+  "prot_ca_rmsd": 23.41,
+  "ca_plddt": 36.665,
+  "n_ca": 450
+ },
+ {
+  "case": "7ROU_66I",
+  "acc": "P54577",
+  "dose": 7,
+  "ok": 0,
+  "lig_rmsd": 11.644,
+  "prot_ca_rmsd": 15.71,
+  "ca_plddt": 38.11,
+  "n_ca": 335
+ },
+ {
+  "case": "7RPZ_6IC",
+  "acc": "P01116",
+  "dose": 205,
+  "ok": 1,
+  "lig_rmsd": 0.891,
+  "prot_ca_rmsd": 0.57,
+  "ca_plddt": 96.74000000000001,
+  "n_ca": 168
+ },
+ {
+  "case": "7RUI_7QZ",
+  "acc": "O60885",
+  "dose": 439,
+  "ok": 1,
+  "lig_rmsd": 1.276,
+  "prot_ca_rmsd": 0.32,
+  "ca_plddt": 98.7,
+  "n_ca": 127
+ },
+ {
+  "case": "7RWO_7WN",
+  "acc": "Q12830",
+  "dose": 28,
+  "ok": 0,
+  "lig_rmsd": 2.353,
+  "prot_ca_rmsd": 0.42,
+  "ca_plddt": 98.86,
+  "n_ca": 119
+ },
+ {
+  "case": "7RWS_4UR",
+  "acc": "A0A1E7G0A2",
+  "dose": 0,
+  "ok": 0,
+  "lig_rmsd": 12.087,
+  "prot_ca_rmsd": 22.6,
+  "ca_plddt": 43.0,
+  "n_ca": 255
+ },
+ {
+  "case": "7S45_ACO",
+  "acc": "A0A8M0FGV6",
+  "dose": 3,
+  "ok": 0,
+  "lig_rmsd": 20.787,
+  "prot_ca_rmsd": 12.42,
+  "ca_plddt": 69.99,
+  "n_ca": 141
+ },
+ {
+  "case": "7S9H_7PP",
+  "acc": "P07900",
+  "dose": 311,
+  "ok": 1,
+  "lig_rmsd": 0.703,
+  "prot_ca_rmsd": 0.39,
+  "ca_plddt": 98.85,
+  "n_ca": 209
+ },
+ {
+  "case": "7SDD_4IP",
+  "acc": "Q5ZRR1",
+  "dose": 1,
+  "ok": 0,
+  "lig_rmsd": 10.803,
+  "prot_ca_rmsd": 14.4,
+  "ca_plddt": 49.29,
+  "n_ca": 288
+ },
+ {
+  "case": "7SED_8VD",
+  "acc": "P22087",
+  "dose": 4,
+  "ok": 0,
+  "lig_rmsd": 6.037,
+  "prot_ca_rmsd": 11.56,
+  "ca_plddt": 74.71,
+  "n_ca": 227
+ },
+ {
+  "case": "7SGV_L30",
+  "acc": "P0DTD1",
+  "dose": 845,
+  "ok": 0,
+  "lig_rmsd": 5.383,
+  "prot_ca_rmsd": 1.45,
+  "ca_plddt": 89.66499999999999,
+  "n_ca": 308
+ },
+ {
+  "case": "7SSM_B7L",
+  "acc": "Q86WV6",
+  "dose": 54,
+  "ok": 0,
+  "lig_rmsd": 6.417,
+  "prot_ca_rmsd": 2.25,
+  "ca_plddt": 91.85,
+  "n_ca": 169
+ },
+ {
+  "case": "7T2I_E9F",
+  "acc": "P21675",
+  "dose": 47,
+  "ok": 0,
+  "lig_rmsd": 40.736,
+  "prot_ca_rmsd": 25.02,
+  "ca_plddt": 97.59,
+  "n_ca": 247
+ },
+ {
+  "case": "7T3F_EM0",
+  "acc": "O60885",
+  "dose": 439,
+  "ok": 1,
+  "lig_rmsd": 0.957,
+  "prot_ca_rmsd": 0.4,
+  "ca_plddt": 98.4,
+  "n_ca": 127
+ },
+ {
+  "case": "7T9O_GEI",
+  "acc": "P12497",
+  "dose": 284,
+  "ok": 0,
+  "lig_rmsd": 35.451,
+  "prot_ca_rmsd": 1.69,
+  "ca_plddt": 94.65,
+  "n_ca": 138
+ },
+ {
+  "case": "7TOM_5AD",
+  "acc": "Q58036",
+  "dose": 0,
+  "ok": 0,
+  "lig_rmsd": 5.945,
+  "prot_ca_rmsd": 17.13,
+  "ca_plddt": 43.07,
+  "n_ca": 499
+ },
+ {
+  "case": "7TUO_KL9",
+  "acc": "Q96RU2",
+  "dose": 8,
+  "ok": 0,
+  "lig_rmsd": 10.12,
+  "prot_ca_rmsd": 23.16,
+  "ca_plddt": 35.32,
+  "n_ca": 320
+ },
+ {
+  "case": "7TWC_CXS",
+  "acc": "A0A2U2H2N4",
+  "dose": 1,
+  "ok": 0,
+  "lig_rmsd": 9.981,
+  "prot_ca_rmsd": 20.63,
+  "ca_plddt": 30.895,
+  "n_ca": 416
+ },
+ {
+  "case": "7U3J_L6U",
+  "acc": "Q8IVV7",
+  "dose": 10,
+  "ok": 0,
+  "lig_rmsd": 5.163,
+  "prot_ca_rmsd": 2.97,
+  "ca_plddt": 87.675,
+  "n_ca": 166
+ },
+ {
+  "case": "7UEY_N0R",
+  "acc": "Q9H999",
+  "dose": 10,
+  "ok": 0,
+  "lig_rmsd": 19.544,
+  "prot_ca_rmsd": 15.85,
+  "ca_plddt": 69.7,
+  "n_ca": 352
+ },
+ {
+  "case": "7UF2_5SP",
+  "acc": "Q9KKP2",
+  "dose": 6,
+  "ok": 0,
+  "lig_rmsd": 11.003,
+  "prot_ca_rmsd": 15.9,
+  "ca_plddt": 37.68,
+  "n_ca": 209
+ },
+ {
+  "case": "7UMV_NUU",
+  "acc": "Q9Y6W6",
+  "dose": 5,
+  "ok": 1,
+  "lig_rmsd": 1.71,
+  "prot_ca_rmsd": 5.42,
+  "ca_plddt": 93.89,
+  "n_ca": 150
+ },
+ {
+  "case": "7UQ3_O2U",
+  "acc": "Q8N371",
+  "dose": 20,
+  "ok": 0,
+  "lig_rmsd": 2.108,
+  "prot_ca_rmsd": 0.67,
+  "ca_plddt": 96.055,
+  "n_ca": 228
+ },
+ {
+  "case": "7USH_82V",
+  "acc": "P25440",
+  "dose": 122,
+  "ok": 1,
+  "lig_rmsd": 0.528,
+  "prot_ca_rmsd": 0.15,
+  "ca_plddt": 98.97,
+  "n_ca": 111
+ },
+ {
+  "case": "7UYB_OK0",
+  "acc": "A0A0F7KYQ8",
+  "dose": 0,
+  "ok": 0,
+  "lig_rmsd": 8.739,
+  "prot_ca_rmsd": 0.64,
+  "ca_plddt": 98.61,
+  "n_ca": 231
+ },
+ {
+  "case": "7V14_ORU",
+  "acc": "P03951",
+  "dose": 97,
+  "ok": 1,
+  "lig_rmsd": 0.28,
+  "prot_ca_rmsd": 0.37,
+  "ca_plddt": 98.91,
+  "n_ca": 236
+ },
+ {
+  "case": "7V3N_AKG",
+  "acc": "A0A9Y2YA89",
+  "dose": 0,
+  "ok": 0,
+  "lig_rmsd": 4.206,
+  "prot_ca_rmsd": 12.04,
+  "ca_plddt": 71.62,
+  "n_ca": 317
+ },
+ {
+  "case": "7V3S_5I9",
+  "acc": "P08581",
+  "dose": 100,
+  "ok": 1,
+  "lig_rmsd": 0.544,
+  "prot_ca_rmsd": 1.39,
+  "ca_plddt": 95.67500000000001,
+  "n_ca": 284
+ },
+ {
+  "case": "7V43_C4O",
+  "acc": "A0A088FL33",
+  "dose": 0,
+  "ok": 0,
+  "lig_rmsd": 4.35,
+  "prot_ca_rmsd": 12.88,
+  "ca_plddt": 64.17,
+  "n_ca": 432
+ },
+ {
+  "case": "7V8Z_5YH",
+  "acc": "Q9R194",
+  "dose": 8,
+  "ok": 0,
+  "lig_rmsd": 9.727,
+  "prot_ca_rmsd": 21.12,
+  "ca_plddt": 34.51,
+  "n_ca": 490
+ },
+ {
+  "case": "7VBU_6I4",
+  "acc": "Q15119",
+  "dose": 30,
+  "ok": 0,
+  "lig_rmsd": 4.193,
+  "prot_ca_rmsd": 1.55,
+  "ca_plddt": 94.49,
+  "n_ca": 340
+ },
+ {
+  "case": "7VC5_9SF",
+  "acc": "A0A7J6JUK2",
+  "dose": 0,
+  "ok": 0,
+  "lig_rmsd": 15.641,
+  "prot_ca_rmsd": 20.39,
+  "ca_plddt": 73.88,
+  "n_ca": 485
+ },
+ {
+  "case": "7W05_GMP",
+  "acc": "B1Q4V2",
+  "dose": 2,
+  "ok": 0,
+  "lig_rmsd": 8.689,
+  "prot_ca_rmsd": 3.95,
+  "ca_plddt": 65.67,
+  "n_ca": 100
+ },
+ {
+  "case": "7W06_ITN",
+  "acc": "A0A0H3B558",
+  "dose": 0,
+  "ok": 0,
+  "lig_rmsd": 12.432,
+  "prot_ca_rmsd": 16.06,
+  "ca_plddt": 39.61,
+  "n_ca": 207
+ },
+ {
+  "case": "7WCF_ACP",
+  "acc": "Q5ZSZ6",
+  "dose": 0,
+  "ok": 0,
+  "lig_rmsd": 12.431,
+  "prot_ca_rmsd": 16.67,
+  "ca_plddt": 33.56,
+  "n_ca": 318
+ },
+ {
+  "case": "7WPW_F15",
+  "acc": "P05413",
+  "dose": 20,
+  "ok": 1,
+  "lig_rmsd": 0.52,
+  "prot_ca_rmsd": 0.21,
+  "ca_plddt": 98.96,
+  "n_ca": 133
+ },
+ {
+  "case": "7X9K_8OG",
+  "acc": "P08337",
+  "dose": 10,
+  "ok": 0,
+  "lig_rmsd": 14.03,
+  "prot_ca_rmsd": 11.63,
+  "ca_plddt": 69.94,
+  "n_ca": 129
+ },
+ {
+  "case": "7XBV_APC",
+  "acc": "A6YEH8",
+  "dose": 0,
+  "ok": 0,
+  "lig_rmsd": 11.345,
+  "prot_ca_rmsd": 16.77,
+  "ca_plddt": 34.43,
+  "n_ca": 409
+ },
+ {
+  "case": "7XEK_9YX",
+  "acc": "O32164",
+  "dose": 13,
+  "ok": 0,
+  "lig_rmsd": 12.507,
+  "prot_ca_rmsd": 20.71,
+  "ca_plddt": 39.87,
+  "n_ca": 413
+ },
+ {
+  "case": "7XFA_D9J",
+  "acc": "P17931",
+  "dose": 96,
+  "ok": 1,
+  "lig_rmsd": 0.371,
+  "prot_ca_rmsd": 0.19,
+  "ca_plddt": 98.975,
+  "n_ca": 138
+ },
+ {
+  "case": "7XI7_4RI",
+  "acc": "P00374",
+  "dose": 79,
+  "ok": 0,
+  "lig_rmsd": 2.033,
+  "prot_ca_rmsd": 0.37,
+  "ca_plddt": 98.62,
+  "n_ca": 186
+ },
+ {
+  "case": "7XIJ_EJ3",
+  "acc": "Q92793",
+  "dose": 108,
+  "ok": 1,
+  "lig_rmsd": 0.781,
+  "prot_ca_rmsd": 1.87,
+  "ca_plddt": 98.46,
+  "n_ca": 131
+ },
+ {
+  "case": "7XQZ_FPF",
+  "acc": "A0A2P2GK84",
+  "dose": 0,
+  "ok": 0,
+  "lig_rmsd": 5.756,
+  "prot_ca_rmsd": 8.57,
+  "ca_plddt": 86.54,
+  "n_ca": 493
+ },
+ {
+  "case": "7YZU_DO7",
+  "acc": "A9CEY9",
+  "dose": 0,
+  "ok": 0,
+  "lig_rmsd": 7.45,
+  "prot_ca_rmsd": 10.54,
+  "ca_plddt": 51.435,
+  "n_ca": 382
+ },
+ {
+  "case": "7Z1Q_NIO",
+  "acc": "A0A3Q7HTY9",
+  "dose": 0,
+  "ok": 0,
+  "lig_rmsd": 4.368,
+  "prot_ca_rmsd": 17.54,
+  "ca_plddt": 42.95,
+  "n_ca": 191
+ },
+ {
+  "case": "7ZF0_DHR",
+  "acc": "Q9SBL1",
+  "dose": 0,
+  "ok": 0,
+  "lig_rmsd": 6.615,
+  "prot_ca_rmsd": 8.21,
+  "ca_plddt": 53.415,
+  "n_ca": 474
+ },
+ {
+  "case": "7ZHP_IQY",
+  "acc": "Q5TCY1",
+  "dose": 7,
+  "ok": 1,
+  "lig_rmsd": 0.344,
+  "prot_ca_rmsd": 2.88,
+  "ca_plddt": 95.28,
+  "n_ca": 293
+ },
+ {
+  "case": "7ZOC_T8E",
+  "acc": "Q46085",
+  "dose": 8,
+  "ok": 0,
+  "lig_rmsd": 3.082,
+  "prot_ca_rmsd": 13.81,
+  "ca_plddt": 50.635,
+  "n_ca": 378
+ },
+ {
+  "case": "7ZU2_DHT",
+  "acc": "P10275",
+  "dose": 82,
+  "ok": 1,
+  "lig_rmsd": 1.364,
+  "prot_ca_rmsd": 0.73,
+  "ca_plddt": 97.785,
+  "n_ca": 242
+ },
+ {
+  "case": "7ZXV_45D",
+  "acc": "P74102",
+  "dose": 11,
+  "ok": 0,
+  "lig_rmsd": 5.111,
+  "prot_ca_rmsd": 16.16,
+  "ca_plddt": 66.85,
+  "n_ca": 312
+ },
+ {
+  "case": "7ZZB_KGX",
+  "acc": "Q8Y8D7",
+  "dose": 61,
+  "ok": 0,
+  "lig_rmsd": 5.92,
+  "prot_ca_rmsd": 18.01,
+  "ca_plddt": 83.01,
+  "n_ca": 264
+ },
+ {
+  "case": "8A2D_KXY",
+  "acc": "P00533",
+  "dose": 237,
+  "ok": 1,
+  "lig_rmsd": 1.964,
+  "prot_ca_rmsd": 3.41,
+  "ca_plddt": 94.89,
+  "n_ca": 281
+ },
+ {
+  "case": "8AAU_LH0",
+  "acc": "P53667",
+  "dose": 8,
+  "ok": 1,
+  "lig_rmsd": 0.755,
+  "prot_ca_rmsd": 1.08,
+  "ca_plddt": 93.61,
+  "n_ca": 291
+ },
+ {
+  "case": "8ACL_LQL",
+  "acc": "P0DTD1",
+  "dose": 845,
+  "ok": 1,
+  "lig_rmsd": 0.376,
+  "prot_ca_rmsd": 0.46,
+  "ca_plddt": 98.79,
+  "n_ca": 301
+ },
+ {
+  "case": "8AEM_LVF",
+  "acc": "P68400",
+  "dose": 209,
+  "ok": 0,
+  "lig_rmsd": 14.981,
+  "prot_ca_rmsd": 0.92,
+  "ca_plddt": 98.64,
+  "n_ca": 327
+ },
+ {
+  "case": "8AEU_M0L",
+  "acc": "Q00987",
+  "dose": 122,
+  "ok": 0,
+  "lig_rmsd": 6.046,
+  "prot_ca_rmsd": 13.97,
+  "ca_plddt": 95.98,
+  "n_ca": 87
+ },
+ {
+  "case": "8AJX_FUM",
+  "acc": "P17117",
+  "dose": 5,
+  "ok": 0,
+  "lig_rmsd": 5.269,
+  "prot_ca_rmsd": 18.71,
+  "ca_plddt": 40.99,
+  "n_ca": 239
+ },
+ {
+  "case": "8AP0_PRP",
+  "acc": "A0A5S9CYM0",
+  "dose": 1,
+  "ok": 0,
+  "lig_rmsd": 6.241,
+  "prot_ca_rmsd": 17.2,
+  "ca_plddt": 34.09,
+  "n_ca": 332
+ },
+ {
+  "case": "8BN6_R53",
+  "acc": "Q9I7C2",
+  "dose": 2,
+  "ok": 1,
+  "lig_rmsd": 0.414,
+  "prot_ca_rmsd": 3.25,
+  "ca_plddt": 80.625,
+  "n_ca": 206
+ },
+ {
+  "case": "8BOM_QU6",
+  "acc": "P29317",
+  "dose": 83,
+  "ok": 1,
+  "lig_rmsd": 0.484,
+  "prot_ca_rmsd": 1.09,
+  "ca_plddt": 98.88,
+  "n_ca": 267
+ },
+ {
+  "case": "8BPL_CP",
+  "acc": "G0S583",
+  "dose": 0,
+  "ok": 0,
+  "lig_rmsd": 7.467,
+  "prot_ca_rmsd": 14.98,
+  "ca_plddt": 60.51,
+  "n_ca": 316
+ },
+ {
+  "case": "8BRO_R7E",
+  "acc": "B4EH86",
+  "dose": 6,
+  "ok": 0,
+  "lig_rmsd": 22.879,
+  "prot_ca_rmsd": 4.43,
+  "ca_plddt": 76.74,
+  "n_ca": 131
+ },
+ {
+  "case": "8BTI_RFO",
+  "acc": "Q6P988",
+  "dose": 41,
+  "ok": 1,
+  "lig_rmsd": 1.368,
+  "prot_ca_rmsd": 0.89,
+  "ca_plddt": 98.515,
+  "n_ca": 350
+ },
+ {
+  "case": "8CGC_LMR",
+  "acc": "P07333",
+  "dose": 21,
+  "ok": 0,
+  "lig_rmsd": 4.658,
+  "prot_ca_rmsd": 8.1,
+  "ca_plddt": 91.73,
+  "n_ca": 311
+ },
+ {
+  "case": "8CNH_V6U",
+  "acc": "Q96PN6",
+  "dose": 30,
+  "ok": 1,
+  "lig_rmsd": 1.586,
+  "prot_ca_rmsd": 2.76,
+  "ca_plddt": 78.78,
+  "n_ca": 452
+ },
+ {
+  "case": "8D39_QDB",
+  "acc": "Q2IU02",
+  "dose": 35,
+  "ok": 0,
+  "lig_rmsd": 2.12,
+  "prot_ca_rmsd": 0.86,
+  "ca_plddt": 96.23,
+  "n_ca": 393
+ },
+ {
+  "case": "8DHG_T78",
+  "acc": "Q02127",
+  "dose": 79,
+  "ok": 1,
+  "lig_rmsd": 1.696,
+  "prot_ca_rmsd": 1.81,
+  "ca_plddt": 98.31,
+  "n_ca": 359
+ },
+ {
+  "case": "8DP2_UMA",
+  "acc": "Q9HVZ9",
+  "dose": 0,
+  "ok": 0,
+  "lig_rmsd": 4.379,
+  "prot_ca_rmsd": 9.44,
+  "ca_plddt": 71.89,
+  "n_ca": 445
+ },
+ {
+  "case": "8DW5_FQ7",
+  "acc": "P02766",
+  "dose": 333,
+  "ok": 0,
+  "lig_rmsd": 8.406,
+  "prot_ca_rmsd": 0.74,
+  "ca_plddt": 98.095,
+  "n_ca": 116
+ },
+ {
+  "case": "8EAD_UY0",
+  "acc": "O60885",
+  "dose": 439,
+  "ok": 1,
+  "lig_rmsd": 1.381,
+  "prot_ca_rmsd": 0.23,
+  "ca_plddt": 98.9,
+  "n_ca": 127
+ },
+ {
+  "case": "8EX2_Q2Q",
+  "acc": "O60674",
+  "dose": 118,
+  "ok": 1,
+  "lig_rmsd": 0.685,
+  "prot_ca_rmsd": 0.46,
+  "ca_plddt": 97.5,
+  "n_ca": 273
+ },
+ {
+  "case": "8FLN_Y7W",
+  "acc": "Q06187",
+  "dose": 107,
+  "ok": 1,
+  "lig_rmsd": 0.372,
+  "prot_ca_rmsd": 0.71,
+  "ca_plddt": 98.46,
+  "n_ca": 263
+ },
+ {
+  "case": "8FLV_ZB9",
+  "acc": "Q06187",
+  "dose": 107,
+  "ok": 1,
+  "lig_rmsd": 0.931,
+  "prot_ca_rmsd": 0.44,
+  "ca_plddt": 98.93,
+  "n_ca": 267
+ },
+ {
+  "case": "8G43_ZU6",
+  "acc": "Q9UBN7",
+  "dose": 17,
+  "ok": 1,
+  "lig_rmsd": 1.775,
+  "prot_ca_rmsd": 5.25,
+  "ca_plddt": 73.54,
+  "n_ca": 99
+ },
+ {
+  "case": "8H0M_2EH",
+  "acc": "A0A024AX32",
+  "dose": 0,
+  "ok": 0,
+  "lig_rmsd": 11.814,
+  "prot_ca_rmsd": 21.68,
+  "ca_plddt": 46.995,
+  "n_ca": 392
+ },
+ {
+  "case": "8HFN_XGC",
+  "acc": "A0QZY0",
+  "dose": 1,
+  "ok": 0,
+  "lig_rmsd": 6.978,
+  "prot_ca_rmsd": 19.31,
+  "ca_plddt": 36.52,
+  "n_ca": 413
+ },
+ {
+  "case": "8HO0_3ZI",
+  "acc": "A0A8I3B027",
+  "dose": 2,
+  "ok": 0,
+  "lig_rmsd": 3.358,
+  "prot_ca_rmsd": 11.57,
+  "ca_plddt": 53.34,
+  "n_ca": 391
+ }
+]

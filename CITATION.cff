@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the manuscript below."
+title: "Exposure, not generalization: analysis code"
+abstract: >-
+  Analysis code for a study of training-set overlap in co-folding benchmarks. Given the OpenFold3
+  training-data index and 226 protein-ligand complexes, it measures what fraction of the benchmark
+  the model trained on, how that fraction relates to accuracy, and whether an alignment removes the
+  relation.
+type: software
+license: MIT
+repository-code: "https://github.com/wipm-edasp/D4-exposure-audit"
+authors:
+  - family-names: "Zhang"
+    given-names: "Xu"
+  - family-names: "Liu"
+    given-names: "Maili"
+  # Full author list to be filled in before release; see the manuscript title page.
+version: "1.0.0"
+date-released: "2026-12-05"
+references:
+  - type: article
+    title: >-
+      Exposure, not generalization: how training-set overlap and benchmark composition decide what
+      co-folding benchmarks measure
+    authors:
+      - family-names: "Zhang"
+        given-names: "Xu"
+    year: 2026
+    status: submitted

@@ -1,0 +1,101 @@
+{
+ "cutoff_fraction_pct": {
+  "2021-09-29": 42.0,
+  "2022-01-01": 49.6,
+  "2022-06-01": 63.3,
+  "2023-01-01": 86.3,
+  "2023-06-01": 100.0
+ },
+ "reweighting": {
+  "rates": {
+   "boltz2_no_msa": [
+    12.9,
+    40.0,
+    74.6
+   ],
+   "chai_no_msa": [
+    51.4,
+    55.7,
+    66.2
+   ],
+   "protenix_msa": [
+    70.0,
+    68.6,
+    83.1
+   ]
+  },
+  "crossover_high_weight": 0.763,
+  "crossover_ci": [
+   0.562,
+   1.07
+  ],
+  "weighted": {
+   "0": {
+    "boltz2_no_msa": 26.4,
+    "chai_no_msa": 53.6,
+    "protenix_msa": 69.3
+   },
+   "0.2": {
+    "boltz2_no_msa": 36.1,
+    "chai_no_msa": 56.1,
+    "protenix_msa": 72.0
+   },
+   "0.4": {
+    "boltz2_no_msa": 45.7,
+    "chai_no_msa": 58.6,
+    "protenix_msa": 74.8
+   },
+   "0.5": {
+    "boltz2_no_msa": 50.5,
+    "chai_no_msa": 59.9,
+    "protenix_msa": 76.2
+   },
+   "0.6": {
+    "boltz2_no_msa": 55.4,
+    "chai_no_msa": 61.1,
+    "protenix_msa": 77.6
+   },
+   "0.8": {
+    "boltz2_no_msa": 65.0,
+    "chai_no_msa": 63.7,
+    "protenix_msa": 80.3
+   },
+   "1.0": {
+    "boltz2_no_msa": 74.6,
+    "chai_no_msa": 66.2,
+    "protenix_msa": 83.1
+   }
+  }
+ },
+ "placebo": {
+  "n": 224,
+  "observed_or": 4.19,
+  "observed_p": 2.724635939612443e-08,
+  "null_mean": 1.02,
+  "null_ci": [
+   0.7,
+   1.45
+  ],
+  "p_perm": 0.0
+ },
+ "mediation": {
+  "n": 224,
+  "total_or": 4.19,
+  "fold_adjusted_or": 1.53,
+  "fold_or": 14.8,
+  "fold_p": null,
+  "proportion": 0.705,
+  "ci": [
+   0.448,
+   1.182
+  ]
+ },
+ "fdr_q": {
+  "0.074": 0.444,
+  "0.65": 0.936,
+  "0.28": 0.56,
+  "1.0": 1.0,
+  "0.17": 0.51,
+  "0.78": 0.936
+ }
+}

@@ -1,0 +1,77 @@
+{
+ "groups": {
+  "old": {
+   "n": 32,
+   "hits": 24,
+   "pct": 75.0,
+   "ci": [
+    57.9,
+    86.7
+   ],
+   "median_rmsd": 0.77,
+   "median_resolution": 2.0
+  },
+  "recent": {
+   "n": 63,
+   "hits": 29,
+   "pct": 46.0,
+   "ci": [
+    34.3,
+    58.2
+   ],
+   "median_rmsd": 2.35,
+   "median_resolution": 1.56
+  },
+  "out": {
+   "n": 130,
+   "hits": 44,
+   "pct": 33.8,
+   "ci": [
+    26.3,
+    42.3
+   ],
+   "median_rmsd": 4.66,
+   "median_resolution": null
+  },
+  "all_members": {
+   "n": 95,
+   "hits": 53,
+   "pct": 55.8,
+   "ci": [
+    45.8,
+    65.4
+   ],
+   "median_rmsd": 1.55,
+   "median_resolution": 1.73
+  }
+ },
+ "contrasts": {
+  "old_vs_out": {
+   "diff": 41.2,
+   "ci95": [
+    22.1,
+    55.1
+   ],
+   "p": 3.8883458718153286e-05,
+   "odds_ratio": 5.86
+  },
+  "recent_vs_out": {
+   "diff": 12.2,
+   "ci95": [
+    -2.3,
+    26.5
+   ],
+   "p": 0.11490801917200037,
+   "odds_ratio": 1.67
+  },
+  "old_vs_recent": {
+   "diff": 29.0,
+   "ci95": [
+    8.0,
+    45.6
+   ],
+   "p": 0.008877812853639866,
+   "odds_ratio": 3.52
+  }
+ }
+}

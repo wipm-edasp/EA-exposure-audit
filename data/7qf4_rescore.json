@@ -1,0 +1,13 @@
+{
+  "case": "7QF4_RBF",
+  "crystal": "7qf4 (https://files.rcsb.org/download/7qf4.cif)",
+  "prediction": "deposit/D4_predictions.tar.gz :: out/boltz_results_7QF4_RBF__v0_canon/predictions/7QF4_RBF__v0_canon/7QF4_RBF__v0_canon_model_0.pdb (no-alignment arm)",
+  "protocol": "Kabsch superposition on residues common to prediction and crystal; protein C-alpha RMSD over the common residues; pass at <= 2 A (deposit README / 26_analyze.py / prot_rmsd.py). Crystal altloc A preferred where present (12 residues have A/B alternate conformations at 0.5 occupancy each).",
+  "n_residues_common": 116,
+  "protein_ca_rmsd_no_alignment_A": 12.332,
+  "pass_le_2A": false,
+  "sensitivity_altloc_B_rmsd_A": 12.331,
+  "sensitivity_index_first_n_rmsd_A": 12.332,
+  "denominator_effect": "7QF4_RBF scores as a fail (>2 A), so the out-of-index protein denominator is 130 (95 in, 130 out) and the rate stays 49/130 = 37.7 % (Wilson 29.8-46.3; difference +19.1; Fisher p = 0.0066), as in Table 2.",
+  "command": "python rescore: parse crystal CA from 7qf4.cif (auth_seq_id 1-116, altloc A preferred) and predicted CA from the tarball member above (resSeq 1-116); numpy Kabsch on the 116 common residues; RMSD = sqrt(mean(squared residuals))."
+}

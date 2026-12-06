@@ -1,0 +1,38 @@
+{
+ "n": 121,
+ "rate": [
+  35.5,
+  70.2,
+  82.6
+ ],
+ "rate4": [
+  46.3,
+  86.8,
+  88.4
+ ],
+ "median": [
+  4.29,
+  1.09,
+  0.64
+ ],
+ "gain": 34.7,
+ "gain_ci": [
+  25.6,
+  43.8
+ ],
+ "median_change": -1.61,
+ "median_change_ci": [
+  -3.24,
+  -0.85
+ ],
+ "median_reduction": 3.2,
+ "median_reduction_ci": [
+  1.55,
+  4.52
+ ],
+ "improved": 73,
+ "worsened": 10,
+ "unchanged": 38,
+ "gap": 47.1,
+ "gap_recovered": 74
+}

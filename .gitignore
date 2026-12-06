@@ -1,0 +1,23 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+
+# placeholders the scripts write into; the inputs under results/ and data/ are versioned
+out/
+legacy/
+runs/
+
+# archives that live in the Zenodo deposit, not in git
+*.tar.gz
+*.tar
+*.zip
+
+# the OpenFold3 index is 4 GB and comes from the AWS registry
+*.sqlite
+*.sqlite-journal
+
+# editors
+.vscode/
+.idea/
+.DS_Store

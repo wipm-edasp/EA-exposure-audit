@@ -1,0 +1,1564 @@
+{
+ "rows": [
+  {
+   "case": "1HQ2_PH2",
+   "chain": "A",
+   "n_ca": 158,
+   "worst_gap": 3.86,
+   "passes": true
+  },
+  {
+   "case": "1KE5_LS1",
+   "chain": "A",
+   "n_ca": 281,
+   "worst_gap": 3.89,
+   "passes": true
+  },
+  {
+   "case": "1L7F_BCZ",
+   "chain": "A",
+   "n_ca": 388,
+   "worst_gap": 3.87,
+   "passes": true
+  },
+  {
+   "case": "1MEH_MOA",
+   "chain": "A",
+   "n_ca": 353,
+   "worst_gap": 3.86,
+   "passes": true
+  },
+  {
+   "case": "1N2V_BDI",
+   "chain": "A",
+   "n_ca": 372,
+   "worst_gap": 3.86,
+   "passes": true
+  },
+  {
+   "case": "1NAV_IH5",
+   "chain": "A",
+   "n_ca": 253,
+   "worst_gap": 3.91,
+   "passes": true
+  },
+  {
+   "case": "1OPK_P16",
+   "chain": "A",
+   "n_ca": 449,
+   "worst_gap": 3.86,
+   "passes": true
+  },
+  {
+   "case": "1OQ5_CEL",
+   "chain": "A",
+   "n_ca": 256,
+   "worst_gap": 3.88,
+   "passes": true
+  },
+  {
+   "case": "1OWE_675",
+   "chain": "A",
+   "n_ca": 245,
+   "worst_gap": 3.97,
+   "passes": true
+  },
+  {
+   "case": "1P2Y_NCT",
+   "chain": "A",
+   "n_ca": 407,
+   "worst_gap": 3.88,
+   "passes": true
+  },
+  {
+   "case": "1PMN_984",
+   "chain": "A",
+   "n_ca": 344,
+   "worst_gap": 3.9,
+   "passes": true
+  },
+  {
+   "case": "1R55_097",
+   "chain": "A",
+   "n_ca": 203,
+   "worst_gap": 3.84,
+   "passes": true
+  },
+  {
+   "case": "1R58_AO5",
+   "chain": "A",
+   "n_ca": 369,
+   "worst_gap": 3.86,
+   "passes": true
+  },
+  {
+   "case": "1R9O_FLP",
+   "chain": "A",
+   "n_ca": 455,
+   "worst_gap": 3.91,
+   "passes": true
+  },
+  {
+   "case": "1S19_MC9",
+   "chain": "A",
+   "n_ca": 253,
+   "worst_gap": 3.84,
+   "passes": true
+  },
+  {
+   "case": "1S3V_TQD",
+   "chain": "A",
+   "n_ca": 186,
+   "worst_gap": 3.9,
+   "passes": true
+  },
+  {
+   "case": "1SJ0_E4D",
+   "chain": "A",
+   "n_ca": 243,
+   "worst_gap": 3.85,
+   "passes": true
+  },
+  {
+   "case": "1T40_ID5",
+   "chain": "A",
+   "n_ca": 316,
+   "worst_gap": 3.91,
+   "passes": true
+  },
+  {
+   "case": "1T46_STI",
+   "chain": "A",
+   "n_ca": 297,
+   "worst_gap": 3.85,
+   "passes": true
+  },
+  {
+   "case": "1TOW_CRZ",
+   "chain": "A",
+   "n_ca": 131,
+   "worst_gap": 3.85,
+   "passes": true
+  },
+  {
+   "case": "1UML_FR4",
+   "chain": "A",
+   "n_ca": 349,
+   "worst_gap": 3.87,
+   "passes": true
+  },
+  {
+   "case": "1UOU_CMU",
+   "chain": "A",
+   "n_ca": 438,
+   "worst_gap": 3.9,
+   "passes": true
+  },
+  {
+   "case": "1V48_HA1",
+   "chain": "A",
+   "n_ca": 261,
+   "worst_gap": 3.86,
+   "passes": true
+  },
+  {
+   "case": "1V4S_MRK",
+   "chain": "A",
+   "n_ca": 448,
+   "worst_gap": 3.85,
+   "passes": true
+  },
+  {
+   "case": "1VCJ_IBA",
+   "chain": "A",
+   "n_ca": 389,
+   "worst_gap": 3.86,
+   "passes": true
+  },
+  {
+   "case": "1XOZ_CIA",
+   "chain": "A",
+   "n_ca": 326,
+   "worst_gap": 3.89,
+   "passes": true
+  },
+  {
+   "case": "1Y6B_AAX",
+   "chain": "A",
+   "n_ca": 266,
+   "worst_gap": 3.89,
+   "passes": true
+  },
+  {
+   "case": "1YWR_LI9",
+   "chain": "A",
+   "n_ca": 338,
+   "worst_gap": 3.88,
+   "passes": true
+  },
+  {
+   "case": "1Z95_198",
+   "chain": "A",
+   "n_ca": 238,
+   "worst_gap": 3.84,
+   "passes": true
+  },
+  {
+   "case": "2BR1_PFP",
+   "chain": "A",
+   "n_ca": 272,
+   "worst_gap": 3.89,
+   "passes": true
+  },
+  {
+   "case": "2BSM_BSM",
+   "chain": "A",
+   "n_ca": 208,
+   "worst_gap": 3.89,
+   "passes": true
+  },
+  {
+   "case": "5S8I_2LY",
+   "chain": "A",
+   "n_ca": 119,
+   "worst_gap": 3.93,
+   "passes": true
+  },
+  {
+   "case": "5SAK_ZRY",
+   "chain": "A",
+   "n_ca": 330,
+   "worst_gap": 3.85,
+   "passes": true
+  },
+  {
+   "case": "5SB2_1K2",
+   "chain": "A",
+   "n_ca": 286,
+   "worst_gap": 3.85,
+   "passes": true
+  },
+  {
+   "case": "5SD5_HWI",
+   "chain": "A",
+   "n_ca": 166,
+   "worst_gap": 3.86,
+   "passes": true
+  },
+  {
+   "case": "5SIS_JSM",
+   "chain": "A",
+   "n_ca": 315,
+   "worst_gap": 3.9,
+   "passes": true
+  },
+  {
+   "case": "6M2B_EZO",
+   "chain": "A",
+   "n_ca": 365,
+   "worst_gap": 3.92,
+   "passes": true
+  },
+  {
+   "case": "6M73_FNR",
+   "chain": "A",
+   "n_ca": 364,
+   "worst_gap": 3.9,
+   "passes": true
+  },
+  {
+   "case": "6T88_MWQ",
+   "chain": "A",
+   "n_ca": 454,
+   "worst_gap": 3.85,
+   "passes": true
+  },
+  {
+   "case": "6TW7_NZB",
+   "chain": "A",
+   "n_ca": 411,
+   "worst_gap": 3.9,
+   "passes": true
+  },
+  {
+   "case": "6WTN_RXT",
+   "chain": "A",
+   "n_ca": 285,
+   "worst_gap": 3.9,
+   "passes": true
+  },
+  {
+   "case": "6X8D_ARA",
+   "chain": "A",
+   "n_ca": 180,
+   "worst_gap": 3.92,
+   "passes": true
+  },
+  {
+   "case": "6XBO_5MC",
+   "chain": "A",
+   "n_ca": 319,
+   "worst_gap": 3.85,
+   "passes": true
+  },
+  {
+   "case": "6XCT_478",
+   "chain": "A",
+   "n_ca": 322,
+   "worst_gap": 3.85,
+   "passes": true
+  },
+  {
+   "case": "6XG5_TOP",
+   "chain": "A",
+   "n_ca": 159,
+   "worst_gap": 3.91,
+   "passes": true
+  },
+  {
+   "case": "6XM9_V55",
+   "chain": "A",
+   "n_ca": 479,
+   "worst_gap": 3.85,
+   "passes": true
+  },
+  {
+   "case": "6XUM_30L",
+   "chain": "A",
+   "n_ca": 316,
+   "worst_gap": 3.86,
+   "passes": true
+  },
+  {
+   "case": "6Y7L_QMG",
+   "chain": "A",
+   "n_ca": 113,
+   "worst_gap": 3.9,
+   "passes": true
+  },
+  {
+   "case": "6YDY_K73",
+   "chain": "A",
+   "n_ca": 223,
+   "worst_gap": 3.85,
+   "passes": true
+  },
+  {
+   "case": "6YQW_82I",
+   "chain": "A",
+   "n_ca": 101,
+   "worst_gap": 3.89,
+   "passes": true
+  },
+  {
+   "case": "6Z0R_Q4H",
+   "chain": "A",
+   "n_ca": 295,
+   "worst_gap": 3.85,
+   "passes": true
+  },
+  {
+   "case": "6Z1C_7EY",
+   "chain": "A",
+   "n_ca": 331,
+   "worst_gap": 3.85,
+   "passes": true
+  },
+  {
+   "case": "6Z5Z_BDF",
+   "chain": "A",
+   "n_ca": 88,
+   "worst_gap": 3.84,
+   "passes": true
+  },
+  {
+   "case": "6ZAE_ACV",
+   "chain": "A",
+   "n_ca": 328,
+   "worst_gap": 3.86,
+   "passes": true
+  },
+  {
+   "case": "6ZCY_QF8",
+   "chain": "A",
+   "n_ca": 265,
+   "worst_gap": 3.92,
+   "passes": true
+  },
+  {
+   "case": "6ZPB_3D1",
+   "chain": "A",
+   "n_ca": 173,
+   "worst_gap": 3.91,
+   "passes": true
+  },
+  {
+   "case": "6ZR8_QOZ",
+   "chain": "A",
+   "n_ca": 260,
+   "worst_gap": 3.86,
+   "passes": true
+  },
+  {
+   "case": "6ZT2_QPK",
+   "chain": "A",
+   "n_ca": 252,
+   "worst_gap": 3.87,
+   "passes": true
+  },
+  {
+   "case": "6ZX3_QRZ",
+   "chain": "A",
+   "n_ca": 256,
+   "worst_gap": 3.89,
+   "passes": true
+  },
+  {
+   "case": "6ZXQ_IMO",
+   "chain": "A",
+   "n_ca": 410,
+   "worst_gap": 3.86,
+   "passes": true
+  },
+  {
+   "case": "7AKL_RK5",
+   "chain": "A",
+   "n_ca": 329,
+   "worst_gap": 3.92,
+   "passes": true
+  },
+  {
+   "case": "7AS1_21G",
+   "chain": "A",
+   "n_ca": 162,
+   "worst_gap": 3.92,
+   "passes": true
+  },
+  {
+   "case": "7B0E_C2E",
+   "chain": "A",
+   "n_ca": 270,
+   "worst_gap": 3.84,
+   "passes": true
+  },
+  {
+   "case": "7BA0_T5H",
+   "chain": "A",
+   "n_ca": 128,
+   "worst_gap": 3.9,
+   "passes": true
+  },
+  {
+   "case": "7BCP_GCO",
+   "chain": "A",
+   "n_ca": 310,
+   "worst_gap": 3.87,
+   "passes": true
+  },
+  {
+   "case": "7BHX_TO5",
+   "chain": "A",
+   "n_ca": 380,
+   "worst_gap": 3.89,
+   "passes": true
+  },
+  {
+   "case": "7BJ6_TVK",
+   "chain": "A",
+   "n_ca": 92,
+   "worst_gap": 3.89,
+   "passes": true
+  },
+  {
+   "case": "7BJJ_TVW",
+   "chain": "A",
+   "n_ca": 260,
+   "worst_gap": 3.93,
+   "passes": true
+  },
+  {
+   "case": "7BLA_WCS",
+   "chain": "A",
+   "n_ca": 102,
+   "worst_gap": 3.86,
+   "passes": true
+  },
+  {
+   "case": "7BLG_GAL",
+   "chain": "A",
+   "n_ca": 142,
+   "worst_gap": 3.85,
+   "passes": true
+  },
+  {
+   "case": "7BTT_F8R",
+   "chain": "A",
+   "n_ca": 304,
+   "worst_gap": 3.89,
+   "passes": true
+  },
+  {
+   "case": "7C6P_SQH",
+   "chain": "A",
+   "n_ca": 105,
+   "worst_gap": 3.85,
+   "passes": true
+  },
+  {
+   "case": "7CL8_TES",
+   "chain": "A",
+   "n_ca": 400,
+   "worst_gap": 3.9,
+   "passes": true
+  },
+  {
+   "case": "7CTM_BDP",
+   "chain": "A",
+   "n_ca": 468,
+   "worst_gap": 3.85,
+   "passes": true
+  },
+  {
+   "case": "7D8Q_GZF",
+   "chain": "A",
+   "n_ca": 174,
+   "worst_gap": 3.91,
+   "passes": true
+  },
+  {
+   "case": "7D9L_GSF",
+   "chain": "A",
+   "n_ca": 215,
+   "worst_gap": 3.91,
+   "passes": true
+  },
+  {
+   "case": "7DIN_MPO",
+   "chain": "A",
+   "n_ca": 106,
+   "worst_gap": 3.85,
+   "passes": true
+  },
+  {
+   "case": "7E2S_BLA",
+   "chain": "A",
+   "n_ca": 233,
+   "worst_gap": 3.85,
+   "passes": true
+  },
+  {
+   "case": "7ELT_TYM",
+   "chain": "A",
+   "n_ca": 330,
+   "worst_gap": 3.86,
+   "passes": true
+  },
+  {
+   "case": "7EN7_J79",
+   "chain": "A",
+   "n_ca": 191,
+   "worst_gap": 3.85,
+   "passes": true
+  },
+  {
+   "case": "7EPV_FDA",
+   "chain": "A",
+   "n_ca": 369,
+   "worst_gap": 3.9,
+   "passes": true
+  },
+  {
+   "case": "7ES1_UDP",
+   "chain": "A",
+   "n_ca": 408,
+   "worst_gap": 3.91,
+   "passes": true
+  },
+  {
+   "case": "7F51_BA7",
+   "chain": "A",
+   "n_ca": 287,
+   "worst_gap": 3.88,
+   "passes": true
+  },
+  {
+   "case": "7F5D_EUO",
+   "chain": "A",
+   "n_ca": 108,
+   "worst_gap": 3.85,
+   "passes": true
+  },
+  {
+   "case": "7F8T_FAD",
+   "chain": "A",
+   "n_ca": 458,
+   "worst_gap": 3.87,
+   "passes": true
+  },
+  {
+   "case": "7JG0_GAR",
+   "chain": "A",
+   "n_ca": 200,
+   "worst_gap": 3.85,
+   "passes": true
+  },
+  {
+   "case": "7JGW_V9S",
+   "chain": "A",
+   "n_ca": 145,
+   "worst_gap": 3.9,
+   "passes": true
+  },
+  {
+   "case": "7JMV_4NC",
+   "chain": "A",
+   "n_ca": 223,
+   "worst_gap": 3.88,
+   "passes": true
+  },
+  {
+   "case": "7JNB_A2G",
+   "chain": "A",
+   "n_ca": 390,
+   "worst_gap": 3.87,
+   "passes": true
+  },
+  {
+   "case": "7JXX_VP7",
+   "chain": "A",
+   "n_ca": 288,
+   "worst_gap": 3.88,
+   "passes": true
+  },
+  {
+   "case": "7KFO_IAC",
+   "chain": "A",
+   "n_ca": 134,
+   "worst_gap": 3.86,
+   "passes": true
+  },
+  {
+   "case": "7KLX_WOV",
+   "chain": "A",
+   "n_ca": 278,
+   "worst_gap": 3.95,
+   "passes": true
+  },
+  {
+   "case": "7L5F_XNG",
+   "chain": "A",
+   "n_ca": 250,
+   "worst_gap": 3.86,
+   "passes": true
+  },
+  {
+   "case": "7L6D_BMF",
+   "chain": "A",
+   "n_ca": 110,
+   "worst_gap": 3.87,
+   "passes": true
+  },
+  {
+   "case": "7L81_UD4",
+   "chain": "A",
+   "n_ca": 216,
+   "worst_gap": 3.9,
+   "passes": true
+  },
+  {
+   "case": "7LB3_XXS",
+   "chain": "A",
+   "n_ca": 137,
+   "worst_gap": 3.88,
+   "passes": true
+  },
+  {
+   "case": "7LCU_XTA",
+   "chain": "A",
+   "n_ca": 470,
+   "worst_gap": 3.87,
+   "passes": true
+  },
+  {
+   "case": "7LOE_Y84",
+   "chain": "A",
+   "n_ca": 163,
+   "worst_gap": 3.84,
+   "passes": true
+  },
+  {
+   "case": "7LT0_ONJ",
+   "chain": "A",
+   "n_ca": 208,
+   "worst_gap": 3.84,
+   "passes": true
+  },
+  {
+   "case": "7LZD_YHY",
+   "chain": "A",
+   "n_ca": 237,
+   "worst_gap": 3.87,
+   "passes": true
+  },
+  {
+   "case": "7LZQ_YJV",
+   "chain": "A",
+   "n_ca": 128,
+   "worst_gap": 3.92,
+   "passes": true
+  },
+  {
+   "case": "7MGT_ZD4",
+   "chain": "A",
+   "n_ca": 319,
+   "worst_gap": 3.85,
+   "passes": true
+  },
+  {
+   "case": "7MY1_IPE",
+   "chain": "A",
+   "n_ca": 280,
+   "worst_gap": 3.92,
+   "passes": true
+  },
+  {
+   "case": "7MZS_GLA",
+   "chain": "A",
+   "n_ca": 190,
+   "worst_gap": 3.86,
+   "passes": true
+  },
+  {
+   "case": "7N03_ZRP",
+   "chain": "A",
+   "n_ca": 154,
+   "worst_gap": 3.99,
+   "passes": true
+  },
+  {
+   "case": "7N4W_P4V",
+   "chain": "A",
+   "n_ca": 183,
+   "worst_gap": 3.88,
+   "passes": true
+  },
+  {
+   "case": "7N6F_0I1",
+   "chain": "A",
+   "n_ca": 436,
+   "worst_gap": 3.91,
+   "passes": true
+  },
+  {
+   "case": "7N7H_CTP",
+   "chain": "A",
+   "n_ca": 289,
+   "worst_gap": 3.87,
+   "passes": true
+  },
+  {
+   "case": "7NA4_1I9",
+   "chain": "A",
+   "n_ca": 96,
+   "worst_gap": 3.88,
+   "passes": true
+  },
+  {
+   "case": "7NB4_U6Q",
+   "chain": "A",
+   "n_ca": 151,
+   "worst_gap": 3.91,
+   "passes": true
+  },
+  {
+   "case": "7NF3_4LU",
+   "chain": "A",
+   "n_ca": 498,
+   "worst_gap": 3.96,
+   "passes": true
+  },
+  {
+   "case": "7NGW_UAW",
+   "chain": "A",
+   "n_ca": 193,
+   "worst_gap": 3.91,
+   "passes": true
+  },
+  {
+   "case": "7NP6_UK8",
+   "chain": "A",
+   "n_ca": 242,
+   "worst_gap": 3.86,
+   "passes": true
+  },
+  {
+   "case": "7NPL_UKZ",
+   "chain": "A",
+   "n_ca": 357,
+   "worst_gap": 3.96,
+   "passes": true
+  },
+  {
+   "case": "7NR8_UOE",
+   "chain": "A",
+   "n_ca": 345,
+   "worst_gap": 3.91,
+   "passes": true
+  },
+  {
+   "case": "7NTG_F6R",
+   "chain": "A",
+   "n_ca": 402,
+   "worst_gap": 3.93,
+   "passes": true
+  },
+  {
+   "case": "7O1T_5X8",
+   "chain": "A",
+   "n_ca": 356,
+   "worst_gap": 3.88,
+   "passes": true
+  },
+  {
+   "case": "7ODX_DGP",
+   "chain": "A",
+   "n_ca": 350,
+   "worst_gap": 3.86,
+   "passes": true
+  },
+  {
+   "case": "7OEO_V9Z",
+   "chain": "A",
+   "n_ca": 111,
+   "worst_gap": 3.9,
+   "passes": true
+  },
+  {
+   "case": "7OFF_VCB",
+   "chain": "A",
+   "n_ca": 291,
+   "worst_gap": 3.84,
+   "passes": true
+  },
+  {
+   "case": "7OKC_VFE",
+   "chain": "A",
+   "n_ca": 264,
+   "worst_gap": 3.91,
+   "passes": true
+  },
+  {
+   "case": "7OLT_58J",
+   "chain": "A",
+   "n_ca": 288,
+   "worst_gap": 3.9,
+   "passes": true
+  },
+  {
+   "case": "7OMJ_GCP",
+   "chain": "A",
+   "n_ca": 308,
+   "worst_gap": 3.85,
+   "passes": true
+  },
+  {
+   "case": "7OMX_CNA",
+   "chain": "A",
+   "n_ca": 196,
+   "worst_gap": 3.9,
+   "passes": true
+  },
+  {
+   "case": "7ORW_7WA",
+   "chain": "A",
+   "n_ca": 124,
+   "worst_gap": 3.91,
+   "passes": true
+  },
+  {
+   "case": "7OZC_G6S",
+   "chain": "A",
+   "n_ca": 485,
+   "worst_gap": 3.92,
+   "passes": true
+  },
+  {
+   "case": "7P2W_4QR",
+   "chain": "A",
+   "n_ca": 204,
+   "worst_gap": 3.91,
+   "passes": true
+  },
+  {
+   "case": "7P4V_DAT",
+   "chain": "A",
+   "n_ca": 113,
+   "worst_gap": 3.91,
+   "passes": true
+  },
+  {
+   "case": "7P5T_5YG",
+   "chain": "A",
+   "n_ca": 396,
+   "worst_gap": 3.87,
+   "passes": true
+  },
+  {
+   "case": "7P85_5ZG",
+   "chain": "A",
+   "n_ca": 335,
+   "worst_gap": 3.92,
+   "passes": true
+  },
+  {
+   "case": "7PGX_FMN",
+   "chain": "A",
+   "n_ca": 146,
+   "worst_gap": 3.88,
+   "passes": true
+  },
+  {
+   "case": "7PL1_SFG",
+   "chain": "A",
+   "n_ca": 210,
+   "worst_gap": 3.87,
+   "passes": true
+  },
+  {
+   "case": "7PRM_81I",
+   "chain": "A",
+   "n_ca": 295,
+   "worst_gap": 3.9,
+   "passes": true
+  },
+  {
+   "case": "7Q19_DSM",
+   "chain": "A",
+   "n_ca": 158,
+   "worst_gap": 3.93,
+   "passes": true
+  },
+  {
+   "case": "7Q2B_M6H",
+   "chain": "A",
+   "n_ca": 283,
+   "worst_gap": 3.91,
+   "passes": true
+  },
+  {
+   "case": "7QF4_RBF",
+   "chain": "A",
+   "n_ca": 116,
+   "worst_gap": 3.96,
+   "passes": true
+  },
+  {
+   "case": "7QGP_DJ8",
+   "chain": "A",
+   "n_ca": 288,
+   "worst_gap": 3.91,
+   "passes": true
+  },
+  {
+   "case": "7QK0_EBL",
+   "chain": "A",
+   "n_ca": 131,
+   "worst_gap": 3.88,
+   "passes": true
+  },
+  {
+   "case": "7QPP_VDX",
+   "chain": "A",
+   "n_ca": 255,
+   "worst_gap": 3.86,
+   "passes": true
+  },
+  {
+   "case": "7R59_I5F",
+   "chain": "A",
+   "n_ca": 347,
+   "worst_gap": 3.93,
+   "passes": true
+  },
+  {
+   "case": "7R7R_AWJ",
+   "chain": "A",
+   "n_ca": 291,
+   "worst_gap": 3.9,
+   "passes": true
+  },
+  {
+   "case": "7RC3_SAH",
+   "chain": "A",
+   "n_ca": 374,
+   "worst_gap": 3.86,
+   "passes": true
+  },
+  {
+   "case": "7REE_4LY",
+   "chain": "A",
+   "n_ca": 290,
+   "worst_gap": 3.86,
+   "passes": true
+  },
+  {
+   "case": "7RH3_59O",
+   "chain": "A",
+   "n_ca": 138,
+   "worst_gap": 3.97,
+   "passes": true
+  },
+  {
+   "case": "7RH8_UTP",
+   "chain": "A",
+   "n_ca": 212,
+   "worst_gap": 3.88,
+   "passes": true
+  },
+  {
+   "case": "7RKW_5TV",
+   "chain": "A",
+   "n_ca": 450,
+   "worst_gap": 3.96,
+   "passes": true
+  },
+  {
+   "case": "7ROU_66I",
+   "chain": "A",
+   "n_ca": 335,
+   "worst_gap": 3.86,
+   "passes": true
+  },
+  {
+   "case": "7RPZ_6IC",
+   "chain": "A",
+   "n_ca": 168,
+   "worst_gap": 3.87,
+   "passes": true
+  },
+  {
+   "case": "7RUI_7QZ",
+   "chain": "A",
+   "n_ca": 127,
+   "worst_gap": 3.89,
+   "passes": true
+  },
+  {
+   "case": "7RWO_7WN",
+   "chain": "A",
+   "n_ca": 119,
+   "worst_gap": 3.86,
+   "passes": true
+  },
+  {
+   "case": "7RWS_4UR",
+   "chain": "A",
+   "n_ca": 255,
+   "worst_gap": 3.85,
+   "passes": true
+  },
+  {
+   "case": "7S45_ACO",
+   "chain": "A",
+   "n_ca": 141,
+   "worst_gap": 3.89,
+   "passes": true
+  },
+  {
+   "case": "7S9H_7PP",
+   "chain": "A",
+   "n_ca": 209,
+   "worst_gap": 4.99,
+   "passes": true
+  },
+  {
+   "case": "7SDD_4IP",
+   "chain": "A",
+   "n_ca": 288,
+   "worst_gap": 3.86,
+   "passes": true
+  },
+  {
+   "case": "7SED_8VD",
+   "chain": "A",
+   "n_ca": 227,
+   "worst_gap": 3.86,
+   "passes": true
+  },
+  {
+   "case": "7SGV_L30",
+   "chain": "A",
+   "n_ca": 308,
+   "worst_gap": 3.92,
+   "passes": true
+  },
+  {
+   "case": "7SSM_B7L",
+   "chain": "A",
+   "n_ca": 169,
+   "worst_gap": 3.93,
+   "passes": true
+  },
+  {
+   "case": "7T2I_E9F",
+   "chain": "A",
+   "n_ca": 247,
+   "worst_gap": 3.9,
+   "passes": true
+  },
+  {
+   "case": "7T3F_EM0",
+   "chain": "A",
+   "n_ca": 127,
+   "worst_gap": 3.88,
+   "passes": true
+  },
+  {
+   "case": "7T9O_GEI",
+   "chain": "A",
+   "n_ca": 138,
+   "worst_gap": 3.87,
+   "passes": true
+  },
+  {
+   "case": "7TOM_5AD",
+   "chain": "A",
+   "n_ca": 498,
+   "worst_gap": 3.87,
+   "passes": true
+  },
+  {
+   "case": "7TUO_KL9",
+   "chain": "A",
+   "n_ca": 320,
+   "worst_gap": 3.86,
+   "passes": true
+  },
+  {
+   "case": "7TWC_CXS",
+   "chain": "A",
+   "n_ca": 409,
+   "worst_gap": 3.86,
+   "passes": true
+  },
+  {
+   "case": "7U3J_L6U",
+   "chain": "A",
+   "n_ca": 166,
+   "worst_gap": 3.87,
+   "passes": true
+  },
+  {
+   "case": "7UEY_N0R",
+   "chain": "A",
+   "n_ca": 352,
+   "worst_gap": 3.88,
+   "passes": true
+  },
+  {
+   "case": "7UF2_5SP",
+   "chain": "A",
+   "n_ca": 209,
+   "worst_gap": 3.85,
+   "passes": true
+  },
+  {
+   "case": "7UMV_NUU",
+   "chain": "A",
+   "n_ca": 150,
+   "worst_gap": 3.87,
+   "passes": true
+  },
+  {
+   "case": "7UQ3_O2U",
+   "chain": "A",
+   "n_ca": 228,
+   "worst_gap": 3.85,
+   "passes": true
+  },
+  {
+   "case": "7USH_82V",
+   "chain": "A",
+   "n_ca": 111,
+   "worst_gap": 3.84,
+   "passes": true
+  },
+  {
+   "case": "7UYB_OK0",
+   "chain": "A",
+   "n_ca": 231,
+   "worst_gap": 3.9,
+   "passes": true
+  },
+  {
+   "case": "7V14_ORU",
+   "chain": "A",
+   "n_ca": 236,
+   "worst_gap": 3.85,
+   "passes": true
+  },
+  {
+   "case": "7V3N_AKG",
+   "chain": "A",
+   "n_ca": 317,
+   "worst_gap": 3.86,
+   "passes": true
+  },
+  {
+   "case": "7V3S_5I9",
+   "chain": "A",
+   "n_ca": 284,
+   "worst_gap": 3.87,
+   "passes": true
+  },
+  {
+   "case": "7V43_C4O",
+   "chain": "A",
+   "n_ca": 432,
+   "worst_gap": 3.93,
+   "passes": true
+  },
+  {
+   "case": "7V8Z_5YH",
+   "chain": "A",
+   "n_ca": 490,
+   "worst_gap": 3.86,
+   "passes": true
+  },
+  {
+   "case": "7VBU_6I4",
+   "chain": "A",
+   "n_ca": 340,
+   "worst_gap": 3.84,
+   "passes": true
+  },
+  {
+   "case": "7VC5_9SF",
+   "chain": "A",
+   "n_ca": 485,
+   "worst_gap": 3.86,
+   "passes": true
+  },
+  {
+   "case": "7W05_GMP",
+   "chain": "A",
+   "n_ca": 100,
+   "worst_gap": 3.85,
+   "passes": true
+  },
+  {
+   "case": "7W06_ITN",
+   "chain": "A",
+   "n_ca": 201,
+   "worst_gap": 3.85,
+   "passes": true
+  },
+  {
+   "case": "7WCF_ACP",
+   "chain": "A",
+   "n_ca": 318,
+   "worst_gap": 3.86,
+   "passes": true
+  },
+  {
+   "case": "7WPW_F15",
+   "chain": "A",
+   "n_ca": 133,
+   "worst_gap": 3.91,
+   "passes": true
+  },
+  {
+   "case": "7X9K_8OG",
+   "chain": "A",
+   "n_ca": 129,
+   "worst_gap": 3.85,
+   "passes": true
+  },
+  {
+   "case": "7XBV_APC",
+   "chain": "A",
+   "n_ca": 409,
+   "worst_gap": 3.9,
+   "passes": true
+  },
+  {
+   "case": "7XEK_9YX",
+   "chain": "A",
+   "n_ca": 413,
+   "worst_gap": 3.91,
+   "passes": true
+  },
+  {
+   "case": "7XFA_D9J",
+   "chain": "A",
+   "n_ca": 138,
+   "worst_gap": 3.89,
+   "passes": true
+  },
+  {
+   "case": "7XI7_4RI",
+   "chain": "A",
+   "n_ca": 186,
+   "worst_gap": 3.89,
+   "passes": true
+  },
+  {
+   "case": "7XIJ_EJ3",
+   "chain": "A",
+   "n_ca": 131,
+   "worst_gap": 3.86,
+   "passes": true
+  },
+  {
+   "case": "7XQZ_FPF",
+   "chain": "A",
+   "n_ca": 493,
+   "worst_gap": 3.85,
+   "passes": true
+  },
+  {
+   "case": "7YZU_DO7",
+   "chain": "A",
+   "n_ca": 382,
+   "worst_gap": 3.91,
+   "passes": true
+  },
+  {
+   "case": "7Z1Q_NIO",
+   "chain": "A",
+   "n_ca": 191,
+   "worst_gap": 3.85,
+   "passes": true
+  },
+  {
+   "case": "7ZF0_DHR",
+   "chain": "A",
+   "n_ca": 474,
+   "worst_gap": 3.86,
+   "passes": true
+  },
+  {
+   "case": "7ZHP_IQY",
+   "chain": "A",
+   "n_ca": 293,
+   "worst_gap": 3.93,
+   "passes": true
+  },
+  {
+   "case": "7ZOC_T8E",
+   "chain": "A",
+   "n_ca": 378,
+   "worst_gap": 3.86,
+   "passes": true
+  },
+  {
+   "case": "7ZU2_DHT",
+   "chain": "A",
+   "n_ca": 242,
+   "worst_gap": 3.87,
+   "passes": true
+  },
+  {
+   "case": "7ZXV_45D",
+   "chain": "A",
+   "n_ca": 312,
+   "worst_gap": 3.85,
+   "passes": true
+  },
+  {
+   "case": "7ZZB_KGX",
+   "chain": "A",
+   "n_ca": 264,
+   "worst_gap": 3.87,
+   "passes": true
+  },
+  {
+   "case": "8A2D_KXY",
+   "chain": "A",
+   "n_ca": 281,
+   "worst_gap": 3.91,
+   "passes": true
+  },
+  {
+   "case": "8ACL_LQL",
+   "chain": "A",
+   "n_ca": 301,
+   "worst_gap": 3.85,
+   "passes": true
+  },
+  {
+   "case": "8AEM_LVF",
+   "chain": "A",
+   "n_ca": 327,
+   "worst_gap": 3.93,
+   "passes": true
+  },
+  {
+   "case": "8AEU_M0L",
+   "chain": "A",
+   "n_ca": 87,
+   "worst_gap": 3.92,
+   "passes": true
+  },
+  {
+   "case": "8AJX_FUM",
+   "chain": "A",
+   "n_ca": 240,
+   "worst_gap": 3.86,
+   "passes": true
+  },
+  {
+   "case": "8AP0_PRP",
+   "chain": "A",
+   "n_ca": 332,
+   "worst_gap": 3.9,
+   "passes": true
+  },
+  {
+   "case": "8BN6_R53",
+   "chain": "A",
+   "n_ca": 206,
+   "worst_gap": 3.89,
+   "passes": true
+  },
+  {
+   "case": "8BOM_QU6",
+   "chain": "A",
+   "n_ca": 267,
+   "worst_gap": 3.86,
+   "passes": true
+  },
+  {
+   "case": "8BPL_CP",
+   "chain": "A",
+   "n_ca": 316,
+   "worst_gap": 3.86,
+   "passes": true
+  },
+  {
+   "case": "8BRO_R7E",
+   "chain": "A",
+   "n_ca": 131,
+   "worst_gap": 3.87,
+   "passes": true
+  },
+  {
+   "case": "8BTI_RFO",
+   "chain": "A",
+   "n_ca": 350,
+   "worst_gap": 3.86,
+   "passes": true
+  },
+  {
+   "case": "8CGC_LMR",
+   "chain": "A",
+   "n_ca": 311,
+   "worst_gap": 3.88,
+   "passes": true
+  },
+  {
+   "case": "8CNH_V6U",
+   "chain": "A",
+   "n_ca": 452,
+   "worst_gap": 3.87,
+   "passes": true
+  },
+  {
+   "case": "8D39_QDB",
+   "chain": "A",
+   "n_ca": 393,
+   "worst_gap": 3.85,
+   "passes": true
+  },
+  {
+   "case": "8DHG_T78",
+   "chain": "A",
+   "n_ca": 359,
+   "worst_gap": 3.9,
+   "passes": true
+  },
+  {
+   "case": "8DP2_UMA",
+   "chain": "A",
+   "n_ca": 445,
+   "worst_gap": 3.86,
+   "passes": true
+  },
+  {
+   "case": "8DW5_FQ7",
+   "chain": "A",
+   "n_ca": 116,
+   "worst_gap": 3.85,
+   "passes": true
+  },
+  {
+   "case": "8E77_ULP",
+   "chain": "A",
+   "n_ca": 358,
+   "worst_gap": 3.9,
+   "passes": true
+  },
+  {
+   "case": "8EAD_UY0",
+   "chain": "A",
+   "n_ca": 127,
+   "worst_gap": 3.88,
+   "passes": true
+  },
+  {
+   "case": "8EX2_Q2Q",
+   "chain": "A",
+   "n_ca": 273,
+   "worst_gap": 3.86,
+   "passes": true
+  },
+  {
+   "case": "8FLN_Y7W",
+   "chain": "A",
+   "n_ca": 263,
+   "worst_gap": 3.9,
+   "passes": true
+  },
+  {
+   "case": "8FLV_ZB9",
+   "chain": "A",
+   "n_ca": 267,
+   "worst_gap": 3.88,
+   "passes": true
+  },
+  {
+   "case": "8G43_ZU6",
+   "chain": "A",
+   "n_ca": 99,
+   "worst_gap": 3.92,
+   "passes": true
+  },
+  {
+   "case": "8H0M_2EH",
+   "chain": "A",
+   "n_ca": 392,
+   "worst_gap": 3.88,
+   "passes": true
+  },
+  {
+   "case": "8HFN_XGC",
+   "chain": "A",
+   "n_ca": 413,
+   "worst_gap": 3.85,
+   "passes": true
+  },
+  {
+   "case": "8HO0_3ZI",
+   "chain": "A",
+   "n_ca": 391,
+   "worst_gap": 3.86,
+   "passes": true
+  }
+ ],
+ "missing": [
+  "1P62_GEO:chain",
+  "6YMS_OZH:chain",
+  "7OCB_V88:chain",
+  "8AAU_LH0:chain"
+ ]
+}

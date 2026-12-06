@@ -1,0 +1,21 @@
+{
+ "n_index": 180975,
+ "w3_nomsa": {
+  "seen_rate": 53.333333333333336,
+  "seen_n": 45,
+  "unseen_rate": 24.324324324324323,
+  "unseen_n": 74
+ },
+ "w3_tpl": {
+  "seen_rate": 77.77777777777777,
+  "seen_n": 45,
+  "unseen_rate": 64.86486486486487,
+  "unseen_n": 74
+ },
+ "w3_n": 119,
+ "w3_seen": 45,
+ "census_n": 1200,
+ "census_seen": 0,
+ "prospective_n": 137,
+ "prospective_seen": 0
+}

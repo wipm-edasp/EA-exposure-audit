@@ -1,0 +1,1127 @@
+[
+ {
+  "case": "1HQ2_PH2",
+  "nomsa": 0.77,
+  "msa": 1.126
+ },
+ {
+  "case": "1KE5_LS1",
+  "nomsa": 0.424,
+  "msa": 0.422
+ },
+ {
+  "case": "1L7F_BCZ",
+  "nomsa": 0.593,
+  "msa": 0.403
+ },
+ {
+  "case": "1MEH_MOA",
+  "nomsa": 6.749,
+  "msa": 7.362
+ },
+ {
+  "case": "1N2V_BDI",
+  "nomsa": 1.333,
+  "msa": 1.1
+ },
+ {
+  "case": "1NAV_IH5",
+  "nomsa": 1.25,
+  "msa": 0.736
+ },
+ {
+  "case": "1OPK_P16",
+  "nomsa": 3.307,
+  "msa": 0.527
+ },
+ {
+  "case": "1OQ5_CEL",
+  "nomsa": 1.071,
+  "msa": 1.197
+ },
+ {
+  "case": "1OWE_675",
+  "nomsa": 0.607,
+  "msa": 0.267
+ },
+ {
+  "case": "1P2Y_NCT",
+  "nomsa": 7.488,
+  "msa": 2.986
+ },
+ {
+  "case": "1P62_GEO",
+  "nomsa": 1.813,
+  "msa": 1.341
+ },
+ {
+  "case": "1PMN_984",
+  "nomsa": 0.558,
+  "msa": 0.615
+ },
+ {
+  "case": "1R55_097",
+  "nomsa": 0.323,
+  "msa": 0.487
+ },
+ {
+  "case": "1R58_AO5",
+  "nomsa": 1.738,
+  "msa": 0.825
+ },
+ {
+  "case": "1R9O_FLP",
+  "nomsa": 17.777,
+  "msa": 9.292
+ },
+ {
+  "case": "1S19_MC9",
+  "nomsa": 0.422,
+  "msa": 0.385
+ },
+ {
+  "case": "1S3V_TQD",
+  "nomsa": 0.307,
+  "msa": 0.304
+ },
+ {
+  "case": "1SJ0_E4D",
+  "nomsa": 0.908,
+  "msa": 0.452
+ },
+ {
+  "case": "1T40_ID5",
+  "nomsa": 0.438,
+  "msa": 0.284
+ },
+ {
+  "case": "1T46_STI",
+  "nomsa": 0.49,
+  "msa": 0.468
+ },
+ {
+  "case": "1TOW_CRZ",
+  "nomsa": 0.624,
+  "msa": 0.539
+ },
+ {
+  "case": "1UML_FR4",
+  "nomsa": 2.183,
+  "msa": 0.735
+ },
+ {
+  "case": "1UOU_CMU",
+  "nomsa": 12.062,
+  "msa": 1.199
+ },
+ {
+  "case": "1V48_HA1",
+  "nomsa": 0.768,
+  "msa": 0.844
+ },
+ {
+  "case": "1V4S_MRK",
+  "nomsa": 4.636,
+  "msa": 0.386
+ },
+ {
+  "case": "1VCJ_IBA",
+  "nomsa": 0.467,
+  "msa": 0.409
+ },
+ {
+  "case": "1XOZ_CIA",
+  "nomsa": 3.301,
+  "msa": 1.342
+ },
+ {
+  "case": "1Y6B_AAX",
+  "nomsa": 1.12,
+  "msa": 0.98
+ },
+ {
+  "case": "1YWR_LI9",
+  "nomsa": 0.667,
+  "msa": 0.513
+ },
+ {
+  "case": "1Z95_198",
+  "nomsa": 0.532,
+  "msa": 0.253
+ },
+ {
+  "case": "2BR1_PFP",
+  "nomsa": 0.65,
+  "msa": 0.424
+ },
+ {
+  "case": "2BSM_BSM",
+  "nomsa": 0.32,
+  "msa": 0.601
+ },
+ {
+  "case": "5S8I_2LY",
+  "nomsa": 5.156,
+  "msa": 1.287
+ },
+ {
+  "case": "5SAK_ZRY",
+  "nomsa": 4.69,
+  "msa": 4.52
+ },
+ {
+  "case": "5SB2_1K2",
+  "nomsa": 0.923,
+  "msa": 0.839
+ },
+ {
+  "case": "5SD5_HWI",
+  "nomsa": 0.71,
+  "msa": 0.679
+ },
+ {
+  "case": "5SIS_JSM",
+  "nomsa": 0.945,
+  "msa": 0.666
+ },
+ {
+  "case": "6M2B_EZO",
+  "nomsa": 1.217,
+  "msa": 0.491
+ },
+ {
+  "case": "6M73_FNR",
+  "nomsa": 9.914,
+  "msa": 0.169
+ },
+ {
+  "case": "6T88_MWQ",
+  "nomsa": 9.987,
+  "msa": 0.807
+ },
+ {
+  "case": "6TW7_NZB",
+  "nomsa": 1.696,
+  "msa": 0.89
+ },
+ {
+  "case": "6WTN_RXT",
+  "nomsa": 0.504,
+  "msa": 0.523
+ },
+ {
+  "case": "6X8D_ARA",
+  "nomsa": 1.847,
+  "msa": 1.349
+ },
+ {
+  "case": "6XBO_5MC",
+  "nomsa": 4.827,
+  "msa": 0.372
+ },
+ {
+  "case": "6XCT_478",
+  "nomsa": 1.651,
+  "msa": 0.633
+ },
+ {
+  "case": "6XG5_TOP",
+  "nomsa": 0.682,
+  "msa": 0.72
+ },
+ {
+  "case": "6XM9_V55",
+  "nomsa": 2.821,
+  "msa": 0.231
+ },
+ {
+  "case": "6XUM_30L",
+  "nomsa": 0.747,
+  "msa": 0.35
+ },
+ {
+  "case": "6Y7L_QMG",
+  "nomsa": 1.34,
+  "msa": 1.244
+ },
+ {
+  "case": "6YDY_K73",
+  "nomsa": 0.332,
+  "msa": 0.328
+ },
+ {
+  "case": "6YMS_OZH",
+  "nomsa": 2.262,
+  "msa": 1.784
+ },
+ {
+  "case": "6YQW_82I",
+  "nomsa": 0.211,
+  "msa": 0.215
+ },
+ {
+  "case": "6Z0R_Q4H",
+  "nomsa": 17.552,
+  "msa": 0.312
+ },
+ {
+  "case": "6Z1C_7EY",
+  "nomsa": 0.463,
+  "msa": 0.656
+ },
+ {
+  "case": "6Z5Z_BDF",
+  "nomsa": 0.434,
+  "msa": 17.648
+ },
+ {
+  "case": "6ZAE_ACV",
+  "nomsa": 1.553,
+  "msa": 0.241
+ },
+ {
+  "case": "6ZCY_QF8",
+  "nomsa": 0.373,
+  "msa": 0.312
+ },
+ {
+  "case": "6ZPB_3D1",
+  "nomsa": 2.981,
+  "msa": 0.591
+ },
+ {
+  "case": "6ZR8_QOZ",
+  "nomsa": 7.716,
+  "msa": 1.684
+ },
+ {
+  "case": "6ZT2_QPK",
+  "nomsa": 10.985,
+  "msa": 3.126
+ },
+ {
+  "case": "6ZX3_QRZ",
+  "nomsa": 8.43,
+  "msa": 0.289
+ },
+ {
+  "case": "6ZXQ_IMO",
+  "nomsa": 8.574,
+  "msa": 0.421
+ },
+ {
+  "case": "7AKL_RK5",
+  "nomsa": 0.341,
+  "msa": 0.323
+ },
+ {
+  "case": "7AS1_21G",
+  "nomsa": 20.747,
+  "msa": 0.636
+ },
+ {
+  "case": "7B0E_C2E",
+  "nomsa": 10.785,
+  "msa": 2.358
+ },
+ {
+  "case": "7BA0_T5H",
+  "nomsa": 0.787,
+  "msa": 0.568
+ },
+ {
+  "case": "7BCP_GCO",
+  "nomsa": 4.111,
+  "msa": 0.281
+ },
+ {
+  "case": "7BHX_TO5",
+  "nomsa": 28.762,
+  "msa": 0.745
+ },
+ {
+  "case": "7BJ6_TVK",
+  "nomsa": 0.258,
+  "msa": 0.623
+ },
+ {
+  "case": "7BJJ_TVW",
+  "nomsa": 0.194,
+  "msa": 0.283
+ },
+ {
+  "case": "7BLA_WCS",
+  "nomsa": 1.105,
+  "msa": 1.582
+ },
+ {
+  "case": "7BLG_GAL",
+  "nomsa": 5.621,
+  "msa": 0.466
+ },
+ {
+  "case": "7BTT_F8R",
+  "nomsa": 0.626,
+  "msa": 0.467
+ },
+ {
+  "case": "7C6P_SQH",
+  "nomsa": 2.269,
+  "msa": 1.876
+ },
+ {
+  "case": "7CL8_TES",
+  "nomsa": 6.018,
+  "msa": 4.465
+ },
+ {
+  "case": "7CTM_BDP",
+  "nomsa": 5.513,
+  "msa": 1.134
+ },
+ {
+  "case": "7D8Q_GZF",
+  "nomsa": 15.09,
+  "msa": 6.389
+ },
+ {
+  "case": "7D9L_GSF",
+  "nomsa": 11.456,
+  "msa": 0.627
+ },
+ {
+  "case": "7DIN_MPO",
+  "nomsa": 8.952,
+  "msa": 0.154
+ },
+ {
+  "case": "7E2S_BLA",
+  "nomsa": 17.301,
+  "msa": 0.819
+ },
+ {
+  "case": "7ELT_TYM",
+  "nomsa": 14.652,
+  "msa": 0.451
+ },
+ {
+  "case": "7EN7_J79",
+  "nomsa": 7.814,
+  "msa": 1.158
+ },
+ {
+  "case": "7EPV_FDA",
+  "nomsa": 7.769,
+  "msa": 0.372
+ },
+ {
+  "case": "7ES1_UDP",
+  "nomsa": 5.527,
+  "msa": 0.221
+ },
+ {
+  "case": "7F51_BA7",
+  "nomsa": 13.092,
+  "msa": 1.19
+ },
+ {
+  "case": "7F5D_EUO",
+  "nomsa": 1.833,
+  "msa": 1.746
+ },
+ {
+  "case": "7F8T_FAD",
+  "nomsa": 14.263,
+  "msa": 0.657
+ },
+ {
+  "case": "7JG0_GAR",
+  "nomsa": 0.775,
+  "msa": 0.428
+ },
+ {
+  "case": "7JGW_V9S",
+  "nomsa": 3.604,
+  "msa": 1.201
+ },
+ {
+  "case": "7JMV_4NC",
+  "nomsa": 8.9,
+  "msa": 0.994
+ },
+ {
+  "case": "7JNB_A2G",
+  "nomsa": 22.02,
+  "msa": 5.872
+ },
+ {
+  "case": "7JXX_VP7",
+  "nomsa": 0.48,
+  "msa": 0.239
+ },
+ {
+  "case": "7KFO_IAC",
+  "nomsa": 4.291,
+  "msa": 0.318
+ },
+ {
+  "case": "7KLX_WOV",
+  "nomsa": 28.377,
+  "msa": 28.709
+ },
+ {
+  "case": "7L5F_XNG",
+  "nomsa": 5.846,
+  "msa": 1.423
+ },
+ {
+  "case": "7L6D_BMF",
+  "nomsa": 0.401,
+  "msa": 0.436
+ },
+ {
+  "case": "7L81_UD4",
+  "nomsa": 17.669,
+  "msa": 1.412
+ },
+ {
+  "case": "7LB3_XXS",
+  "nomsa": 2.336,
+  "msa": 0.418
+ },
+ {
+  "case": "7LCU_XTA",
+  "nomsa": 8.157,
+  "msa": 5.096
+ },
+ {
+  "case": "7LOE_Y84",
+  "nomsa": 1.422,
+  "msa": 0.912
+ },
+ {
+  "case": "7LT0_ONJ",
+  "nomsa": 0.528,
+  "msa": 0.448
+ },
+ {
+  "case": "7LZD_YHY",
+  "nomsa": 2.345,
+  "msa": 0.624
+ },
+ {
+  "case": "7LZQ_YJV",
+  "nomsa": 4.972,
+  "msa": 0.435
+ },
+ {
+  "case": "7MGT_ZD4",
+  "nomsa": 13.125,
+  "msa": 1.02
+ },
+ {
+  "case": "7MY1_IPE",
+  "nomsa": 6.644,
+  "msa": 8.149
+ },
+ {
+  "case": "7MZS_GLA",
+  "nomsa": 1.579,
+  "msa": 1.49
+ },
+ {
+  "case": "7N03_ZRP",
+  "nomsa": 1.942,
+  "msa": 0.514
+ },
+ {
+  "case": "7N4W_P4V",
+  "nomsa": 10.642,
+  "msa": 1.148
+ },
+ {
+  "case": "7N6F_0I1",
+  "nomsa": 9.664,
+  "msa": 3.024
+ },
+ {
+  "case": "7N7H_CTP",
+  "nomsa": 12.687,
+  "msa": 0.357
+ },
+ {
+  "case": "7NA4_1I9",
+  "nomsa": 0.592,
+  "msa": 0.557
+ },
+ {
+  "case": "7NB4_U6Q",
+  "nomsa": 0.661,
+  "msa": 0.536
+ },
+ {
+  "case": "7NF3_4LU",
+  "nomsa": 5.585,
+  "msa": 0.208
+ },
+ {
+  "case": "7NGW_UAW",
+  "nomsa": 2.349,
+  "msa": 2.332
+ },
+ {
+  "case": "7NP6_UK8",
+  "nomsa": 0.395,
+  "msa": 0.489
+ },
+ {
+  "case": "7NPL_UKZ",
+  "nomsa": 13.239,
+  "msa": 5.154
+ },
+ {
+  "case": "7NR8_UOE",
+  "nomsa": 0.515,
+  "msa": 0.552
+ },
+ {
+  "case": "7NTG_F6R",
+  "nomsa": 10.497,
+  "msa": 0.984
+ },
+ {
+  "case": "7O1T_5X8",
+  "nomsa": 1.051,
+  "msa": 0.376
+ },
+ {
+  "case": "7OCB_V88",
+  "nomsa": 3.373,
+  "msa": 1.831
+ },
+ {
+  "case": "7ODX_DGP",
+  "nomsa": 9.527,
+  "msa": 4.101
+ },
+ {
+  "case": "7OEO_V9Z",
+  "nomsa": 0.712,
+  "msa": 0.577
+ },
+ {
+  "case": "7OFF_VCB",
+  "nomsa": 1.013,
+  "msa": 1.029
+ },
+ {
+  "case": "7OKC_VFE",
+  "nomsa": 10.804,
+  "msa": 2.148
+ },
+ {
+  "case": "7OLT_58J",
+  "nomsa": 7.681,
+  "msa": 0.535
+ },
+ {
+  "case": "7OMJ_GCP",
+  "nomsa": 1.529,
+  "msa": 0.291
+ },
+ {
+  "case": "7OMX_CNA",
+  "nomsa": 9.092,
+  "msa": 1.074
+ },
+ {
+  "case": "7ORW_7WA",
+  "nomsa": 24.224,
+  "msa": 0.281
+ },
+ {
+  "case": "7OZC_G6S",
+  "nomsa": 3.225,
+  "msa": 0.368
+ },
+ {
+  "case": "7P2W_4QR",
+  "nomsa": 2.952,
+  "msa": 2.533
+ },
+ {
+  "case": "7P4V_DAT",
+  "nomsa": 7.109,
+  "msa": 1.223
+ },
+ {
+  "case": "7P5T_5YG",
+  "nomsa": 8.657,
+  "msa": 0.84
+ },
+ {
+  "case": "7P85_5ZG",
+  "nomsa": 3.891,
+  "msa": 3.992
+ },
+ {
+  "case": "7PGX_FMN",
+  "nomsa": 3.153,
+  "msa": 0.324
+ },
+ {
+  "case": "7PL1_SFG",
+  "nomsa": 1.092,
+  "msa": 0.641
+ },
+ {
+  "case": "7PRM_81I",
+  "nomsa": 1.065,
+  "msa": 9.369
+ },
+ {
+  "case": "7Q19_DSM",
+  "nomsa": 14.388,
+  "msa": 3.351
+ },
+ {
+  "case": "7Q2B_M6H",
+  "nomsa": 4.2,
+  "msa": 0.794
+ },
+ {
+  "case": "7QF4_RBF",
+  "nomsa": 5.155,
+  "msa": 0.531
+ },
+ {
+  "case": "7QGP_DJ8",
+  "nomsa": 1.197,
+  "msa": 1.118
+ },
+ {
+  "case": "7QK0_EBL",
+  "nomsa": 4.507,
+  "msa": 25.856
+ },
+ {
+  "case": "7QPP_VDX",
+  "nomsa": 0.185,
+  "msa": 0.106
+ },
+ {
+  "case": "7R59_I5F",
+  "nomsa": 8.105,
+  "msa": 0.482
+ },
+ {
+  "case": "7R7R_AWJ",
+  "nomsa": 0.477,
+  "msa": 0.672
+ },
+ {
+  "case": "7RC3_SAH",
+  "nomsa": 1.344,
+  "msa": 0.247
+ },
+ {
+  "case": "7REE_4LY",
+  "nomsa": 0.495,
+  "msa": 0.539
+ },
+ {
+  "case": "7RH3_59O",
+  "nomsa": 0.572,
+  "msa": 1.647
+ },
+ {
+  "case": "7RH8_UTP",
+  "nomsa": 25.708,
+  "msa": 1.0
+ },
+ {
+  "case": "7RKW_5TV",
+  "nomsa": 8.538,
+  "msa": 2.101
+ },
+ {
+  "case": "7ROU_66I",
+  "nomsa": 11.644,
+  "msa": 0.554
+ },
+ {
+  "case": "7RPZ_6IC",
+  "nomsa": 0.891,
+  "msa": 0.634
+ },
+ {
+  "case": "7RUI_7QZ",
+  "nomsa": 1.276,
+  "msa": 0.628
+ },
+ {
+  "case": "7RWO_7WN",
+  "nomsa": 2.353,
+  "msa": 2.344
+ },
+ {
+  "case": "7RWS_4UR",
+  "nomsa": 12.087,
+  "msa": 0.427
+ },
+ {
+  "case": "7S45_ACO",
+  "nomsa": 20.787,
+  "msa": 1.381
+ },
+ {
+  "case": "7S9H_7PP",
+  "nomsa": 0.703,
+  "msa": 0.699
+ },
+ {
+  "case": "7SDD_4IP",
+  "nomsa": 10.803,
+  "msa": 0.771
+ },
+ {
+  "case": "7SED_8VD",
+  "nomsa": 6.037,
+  "msa": 0.745
+ },
+ {
+  "case": "7SGV_L30",
+  "nomsa": 5.383,
+  "msa": 4.813
+ },
+ {
+  "case": "7SSM_B7L",
+  "nomsa": 6.417,
+  "msa": 6.438
+ },
+ {
+  "case": "7T2I_E9F",
+  "nomsa": 40.736,
+  "msa": 0.627
+ },
+ {
+  "case": "7T3F_EM0",
+  "nomsa": 0.957,
+  "msa": 0.945
+ },
+ {
+  "case": "7T9O_GEI",
+  "nomsa": 35.451,
+  "msa": 36.089
+ },
+ {
+  "case": "7TOM_5AD",
+  "nomsa": 5.945,
+  "msa": 0.866
+ },
+ {
+  "case": "7TUO_KL9",
+  "nomsa": 10.12,
+  "msa": 4.554
+ },
+ {
+  "case": "7TWC_CXS",
+  "nomsa": 9.981,
+  "msa": 7.609
+ },
+ {
+  "case": "7U3J_L6U",
+  "nomsa": 5.163,
+  "msa": 1.599
+ },
+ {
+  "case": "7UEY_N0R",
+  "nomsa": 19.544,
+  "msa": 1.129
+ },
+ {
+  "case": "7UF2_5SP",
+  "nomsa": 11.003,
+  "msa": 1.406
+ },
+ {
+  "case": "7UMV_NUU",
+  "nomsa": 1.71,
+  "msa": 1.087
+ },
+ {
+  "case": "7UQ3_O2U",
+  "nomsa": 2.108,
+  "msa": 0.402
+ },
+ {
+  "case": "7USH_82V",
+  "nomsa": 0.528,
+  "msa": 0.489
+ },
+ {
+  "case": "7UYB_OK0",
+  "nomsa": 8.739,
+  "msa": 0.475
+ },
+ {
+  "case": "7V14_ORU",
+  "nomsa": 0.28,
+  "msa": 0.435
+ },
+ {
+  "case": "7V3N_AKG",
+  "nomsa": 4.206,
+  "msa": 0.425
+ },
+ {
+  "case": "7V3S_5I9",
+  "nomsa": 0.544,
+  "msa": 0.375
+ },
+ {
+  "case": "7V43_C4O",
+  "nomsa": 4.35,
+  "msa": 0.586
+ },
+ {
+  "case": "7V8Z_5YH",
+  "nomsa": 9.727,
+  "msa": 1.134
+ },
+ {
+  "case": "7VBU_6I4",
+  "nomsa": 4.193,
+  "msa": 0.391
+ },
+ {
+  "case": "7VC5_9SF",
+  "nomsa": 15.641,
+  "msa": 0.293
+ },
+ {
+  "case": "7W05_GMP",
+  "nomsa": 8.689,
+  "msa": 0.637
+ },
+ {
+  "case": "7W06_ITN",
+  "nomsa": 12.432,
+  "msa": 0.547
+ },
+ {
+  "case": "7WCF_ACP",
+  "nomsa": 12.431,
+  "msa": 0.816
+ },
+ {
+  "case": "7WPW_F15",
+  "nomsa": 0.52,
+  "msa": 0.708
+ },
+ {
+  "case": "7X9K_8OG",
+  "nomsa": 14.03,
+  "msa": 0.496
+ },
+ {
+  "case": "7XBV_APC",
+  "nomsa": 11.345,
+  "msa": 1.132
+ },
+ {
+  "case": "7XEK_9YX",
+  "nomsa": 12.507,
+  "msa": 0.481
+ },
+ {
+  "case": "7XFA_D9J",
+  "nomsa": 0.371,
+  "msa": 0.387
+ },
+ {
+  "case": "7XI7_4RI",
+  "nomsa": 2.033,
+  "msa": 0.573
+ },
+ {
+  "case": "7XIJ_EJ3",
+  "nomsa": 0.781,
+  "msa": 0.667
+ },
+ {
+  "case": "7XQZ_FPF",
+  "nomsa": 5.756,
+  "msa": 1.192
+ },
+ {
+  "case": "7YZU_DO7",
+  "nomsa": 7.45,
+  "msa": 0.254
+ },
+ {
+  "case": "7Z1Q_NIO",
+  "nomsa": 4.368,
+  "msa": 2.572
+ },
+ {
+  "case": "7ZF0_DHR",
+  "nomsa": 6.615,
+  "msa": 0.338
+ },
+ {
+  "case": "7ZHP_IQY",
+  "nomsa": 0.344,
+  "msa": 0.252
+ },
+ {
+  "case": "7ZOC_T8E",
+  "nomsa": 3.082,
+  "msa": 0.647
+ },
+ {
+  "case": "7ZU2_DHT",
+  "nomsa": 1.364,
+  "msa": 0.081
+ },
+ {
+  "case": "7ZXV_45D",
+  "nomsa": 5.111,
+  "msa": 0.663
+ },
+ {
+  "case": "7ZZB_KGX",
+  "nomsa": 5.92,
+  "msa": 1.447
+ },
+ {
+  "case": "8A2D_KXY",
+  "nomsa": 1.964,
+  "msa": 0.872
+ },
+ {
+  "case": "8AAU_LH0",
+  "nomsa": 0.755,
+  "msa": 0.673
+ },
+ {
+  "case": "8ACL_LQL",
+  "nomsa": 0.376,
+  "msa": 0.442
+ },
+ {
+  "case": "8AEM_LVF",
+  "nomsa": 14.981,
+  "msa": 14.893
+ },
+ {
+  "case": "8AEU_M0L",
+  "nomsa": 6.046,
+  "msa": 6.126
+ },
+ {
+  "case": "8AJX_FUM",
+  "nomsa": 5.269,
+  "msa": 3.842
+ },
+ {
+  "case": "8AP0_PRP",
+  "nomsa": 6.241,
+  "msa": 1.039
+ },
+ {
+  "case": "8BN6_R53",
+  "nomsa": 0.414,
+  "msa": 0.663
+ },
+ {
+  "case": "8BOM_QU6",
+  "nomsa": 0.484,
+  "msa": 0.762
+ },
+ {
+  "case": "8BPL_CP",
+  "nomsa": 7.467,
+  "msa": 0.856
+ },
+ {
+  "case": "8BRO_R7E",
+  "nomsa": 22.879,
+  "msa": 24.45
+ },
+ {
+  "case": "8BTI_RFO",
+  "nomsa": 1.368,
+  "msa": 0.716
+ },
+ {
+  "case": "8CGC_LMR",
+  "nomsa": 4.658,
+  "msa": 2.008
+ },
+ {
+  "case": "8CNH_V6U",
+  "nomsa": 1.586,
+  "msa": 0.932
+ },
+ {
+  "case": "8D39_QDB",
+  "nomsa": 2.12,
+  "msa": 3.504
+ },
+ {
+  "case": "8DHG_T78",
+  "nomsa": 1.696,
+  "msa": 0.612
+ },
+ {
+  "case": "8DP2_UMA",
+  "nomsa": 4.379,
+  "msa": 0.538
+ },
+ {
+  "case": "8DW5_FQ7",
+  "nomsa": 8.406,
+  "msa": 6.956
+ },
+ {
+  "case": "8EAD_UY0",
+  "nomsa": 1.381,
+  "msa": 1.121
+ },
+ {
+  "case": "8EX2_Q2Q",
+  "nomsa": 0.685,
+  "msa": 0.436
+ },
+ {
+  "case": "8FLN_Y7W",
+  "nomsa": 0.372,
+  "msa": 0.312
+ },
+ {
+  "case": "8FLV_ZB9",
+  "nomsa": 0.931,
+  "msa": 0.897
+ },
+ {
+  "case": "8G43_ZU6",
+  "nomsa": 1.775,
+  "msa": 0.245
+ },
+ {
+  "case": "8H0M_2EH",
+  "nomsa": 11.814,
+  "msa": 1.493
+ },
+ {
+  "case": "8HFN_XGC",
+  "nomsa": 6.978,
+  "msa": 0.919
+ },
+ {
+  "case": "8HO0_3ZI",
+  "nomsa": 3.358,
+  "msa": 0.84
+ }
+]
