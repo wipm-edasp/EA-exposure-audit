@@ -155,3 +155,7 @@ Code is MIT licensed; see `LICENSE`.
 ## Citation
 
 See `CITATION.cff`. If you use the tables rather than the code, cite the paper and the deposit.
+
+## Contact
+
+For questions about the code or data, contact xiaoxj007@outlook.com.
