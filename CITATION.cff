@@ -8,7 +8,7 @@ abstract: >-
   relation.
 type: software
 license: MIT
-repository-code: "https://github.com/wipm-edasp/D4-exposure-audit"
+repository-code: "https://github.com/wipm-edasp/EA-exposure-audit"
 authors:
   - family-names: "Xiao"
     given-names: "Xiongjie"
@@ -20,7 +20,7 @@ authors:
     given-names: "Xu"
   - family-names: "Liu"
     given-names: "Maili"
-version: "1.1.0"
+version: "1.2.0"
 date-released: "2026-12-08"
 references:
   - type: article

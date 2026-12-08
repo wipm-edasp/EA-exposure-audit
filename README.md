@@ -6,7 +6,7 @@ shape what a co-folding benchmark measures."*
 The manuscript's claim is that a co-folding benchmark's accuracy is set by how much of it sits in the
 model's training set, and that the usual proxies (sequence identity, release date, ligand similarity)
 measure resemblance rather than membership. This repository contains the analysis and the per-case
-tables; the 1,356 predicted poses are release assets for tag `v1.1.0`; the same material is in the
+tables; the 1,356 predicted poses are release assets for tag `v1.2.0`; the same material is in the
 Zenodo deposit.
 
 ## Layout
@@ -25,16 +25,16 @@ source data behind SI S14 and S15.
 
 Two archives are **not** here, because they are model output rather than code and total 70 MB:
 
-| asset (tag `v1.1.0`) | contents | cases |
+| asset (tag `v1.2.0`) | contents | cases |
 |---|---|---|
-| `D4_predictions.tar.gz` | Boltz-2, no-alignment and full-alignment arms | 450 |
-| `D4_third_party_poses.tar.gz` | Chai-1 (canonical and ligand-order permutation, 456) and Protenix (canonical and ligand-order permutation, 450) | 906 |
+| `EA_predictions.tar.gz` | Boltz-2, no-alignment and full-alignment arms | 450 |
+| `EA_third_party_poses.tar.gz` | Chai-1 (canonical and ligand-order permutation, 456) and Protenix (canonical and ligand-order permutation, 450) | 906 |
 
 They are prepared as release assets, not repository history. Each unpacks under `runs/`, so
 
 ```
-tar -xzf D4_predictions.tar.gz
-tar -xzf D4_third_party_poses.tar.gz
+tar -xzf EA_predictions.tar.gz
+tar -xzf EA_third_party_poses.tar.gz
 ```
 
 beside a clone gives `runs/out`, `runs/out_msa`, `runs/chai_out` and `runs/protenix_out_msa`, which is
