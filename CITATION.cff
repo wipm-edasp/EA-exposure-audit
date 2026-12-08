@@ -10,20 +10,33 @@ type: software
 license: MIT
 repository-code: "https://github.com/wipm-edasp/D4-exposure-audit"
 authors:
+  - family-names: "Xiao"
+    given-names: "Xiongjie"
+  - family-names: "Huang"
+    given-names: "Yi"
+  - family-names: "Jiang"
+    given-names: "Bin"
   - family-names: "Zhang"
     given-names: "Xu"
   - family-names: "Liu"
     given-names: "Maili"
-  # Full author list to be filled in before release; see the manuscript title page.
-version: "1.0.0"
-date-released: "2026-12-05"
+version: "1.1.0"
+date-released: "2026-12-08"
 references:
   - type: article
     title: >-
-      Exposure, not generalization: how training-set overlap and benchmark composition decide what
-      co-folding benchmarks measure
+      Exposure, not generalization: how training-set overlap and benchmark composition shape what
+      a co-folding benchmark measures
     authors:
+      - family-names: "Xiao"
+        given-names: "Xiongjie"
+      - family-names: "Huang"
+        given-names: "Yi"
+      - family-names: "Jiang"
+        given-names: "Bin"
       - family-names: "Zhang"
         given-names: "Xu"
+      - family-names: "Liu"
+        given-names: "Maili"
     year: 2026
     status: submitted

@@ -5,15 +5,16 @@ Treatment: in_index (== release on or before the cutoff) -> deterministic in thi
 so the design is a sharp RD; the estimand is the jump in accuracy at the cutoff.
 """
 import json, os, sys
+from pathlib import Path
 import numpy as np
 from scipy import stats
 from common import ols_hc1, logit_hc1
 
-ROOT = os.path.expanduser("~/work/nature")
-MEM = f"{ROOT}/submission/D4_NCS_2026-11-24/source_data/source_data_membership.csv"
-DOSE = f"{ROOT}/export/2026-11-23/08_reproduce/results/D4_membership/exposure_dose.json"
+ROOT = Path(os.environ.get("D4_ROOT", ".")).resolve()
+MEM = ROOT / "data" / "source_data_membership.csv"
+DOSE = ROOT / "results/D4_membership/exposure_dose.json"
 CUT = "2021-09-29"
-OUT = f"{ROOT}/out"
+OUT = ROOT / "out"
 os.makedirs(OUT, exist_ok=True)
 
 

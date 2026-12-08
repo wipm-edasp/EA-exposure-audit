@@ -1,3 +1,4 @@
+import os
 """R3 verification: cluster bootstrap for the D4 dose model, denominators, Table 3 median."""
 import json
 from pathlib import Path
@@ -6,7 +7,7 @@ import numpy as np
 import pandas as pd
 from scipy.stats import fisher_exact
 
-ROOT = Path(r"C:\Users\CryoProbe\Documents\OpenScience\projects\Natrure文章\.worktrees\new-direction-isolated")
+ROOT = Path(os.environ.get("D4_ROOT", ".")).resolve()
 R = ROOT / "results/D4_membership"
 
 dose = json.loads((R / "exposure_dose.json").read_text())

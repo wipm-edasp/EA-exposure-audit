@@ -3,9 +3,10 @@ import json, os
 import numpy as np
 import csv
 
-ROOT = os.path.expanduser("~/work/nature")
-P = f"{ROOT}/export/2026-11-23/08_reproduce/results/B_calibration/poses.csv"
-OUT = f"{ROOT}/out"
+from pathlib import Path
+ROOT = Path(os.environ.get("D4_ROOT", ".")).resolve()
+P = ROOT / "results" / "B_calibration" / "poses.csv"
+OUT = ROOT / "out"
 os.makedirs(OUT, exist_ok=True)
 
 rows = list(csv.DictReader(open(P, encoding="utf-8")))

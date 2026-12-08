@@ -1,3 +1,4 @@
+import os
 """M1 second pass: stratum-wise model comparison + within-model MSA control."""
 import json
 from pathlib import Path
@@ -5,7 +6,7 @@ from pathlib import Path
 import numpy as np
 from scipy.stats import fisher_exact
 
-ROOT = Path(r"C:\Users\CryoProbe\Documents\OpenScience\projects\Natrure文章\.worktrees\new-direction-isolated")
+ROOT = Path(os.environ.get("D4_ROOT", ".")).resolve()
 perf = json.loads((ROOT / "results/B_multimodel/per_case_accuracy.json").read_text())
 dose = {r["case"]: r["dose"] for r in json.loads(
     (ROOT / "results/D4_membership/exposure_dose.json").read_text())}

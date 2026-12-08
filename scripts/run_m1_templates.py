@@ -1,3 +1,4 @@
+import os
 """M1 third pass: template handle + bootstrap of the crossover; correct the panel-a labels."""
 import json
 from pathlib import Path
@@ -5,7 +6,7 @@ from pathlib import Path
 import numpy as np
 from scipy.stats import fisher_exact
 
-ROOT = Path(r"C:\Users\CryoProbe\Documents\OpenScience\projects\Natrure文章\.worktrees\new-direction-isolated")
+ROOT = Path(os.environ.get("D4_ROOT", ".")).resolve()
 OUT = ROOT / "results/M1_exposure_matched"
 OUT.mkdir(parents=True, exist_ok=True)
 

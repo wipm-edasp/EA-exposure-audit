@@ -8,11 +8,12 @@ import numpy as np
 from scipy import stats
 from common import boot_diff_rate
 
-ROOT = os.path.expanduser("~/work/nature")
-ARM = f"{ROOT}/export/2026-11-23/02_D3_NMI/source_data/source_data_three_arm.csv"
-MEM = f"{ROOT}/submission/D4_NCS_2026-11-24/source_data/source_data_membership.csv"
-DOSE = f"{ROOT}/export/2026-11-23/08_reproduce/results/D4_membership/exposure_dose.json"
-OUT = f"{ROOT}/out"
+from pathlib import Path
+ROOT = Path(os.environ.get("D4_ROOT", ".")).resolve()
+ARM = ROOT / "data" / "source_data_three_arm.csv"
+MEM = ROOT / "data" / "source_data_membership.csv"
+DOSE = ROOT / "results/D4_membership/exposure_dose.json"
+OUT = ROOT / "out"
 os.makedirs(OUT, exist_ok=True)
 
 

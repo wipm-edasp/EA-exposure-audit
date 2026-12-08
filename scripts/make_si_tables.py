@@ -1,3 +1,4 @@
+import os
 """Generate Source Data tables for the D4, D3 and D2 supplementary information."""
 import csv
 import json
@@ -6,7 +7,7 @@ from pathlib import Path
 
 import numpy as np
 
-ROOT = Path(r"C:\Users\CryoProbe\Documents\OpenScience\projects\Natrure文章\.worktrees\new-direction-isolated")
+ROOT = Path(os.environ.get("D4_ROOT", ".")).resolve()
 RES = ROOT / "results"
 
 

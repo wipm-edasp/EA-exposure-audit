@@ -1,43 +1,44 @@
 # Exposure, not generalization — analysis code
 
 Code accompanying *"Exposure, not generalization: how training-set overlap and benchmark composition
-decide what co-folding benchmarks measure."*
+shape what a co-folding benchmark measures."*
 
 The manuscript's claim is that a co-folding benchmark's accuracy is set by how much of it sits in the
 model's training set, and that the usual proxies (sequence identity, release date, ligand similarity)
 measure resemblance rather than membership. This repository contains the analysis and the per-case
-tables; the 1,356 predicted poses are attached to release v1.0.0 here, and the same material is
-archived at Zenodo when the paper is accepted.
+tables; the 1,356 predicted poses are release assets for tag `v1.1.0`; the same material is in the
+Zenodo deposit.
 
 ## Layout
 
 ```
-scripts/                    38 analysis scripts, grouped by role below
-data/                       the 226-complex table and its derivatives
+scripts/                    40 analysis scripts, grouped by role below
+data/                       the 226-complex table, per-case metadata and derivatives
 data/aggregate/             JSON outputs behind every table and figure
 results/D4_membership/      intermediate JSON the statistics scripts read
 results/D3_channel_matrix/  the three-arm table, reported in section 2.7
 results/M1_exposure_matched/ the crossover fit
 ```
 
-Three archives are **not** here, because they are model output rather than code and total 70 MB:
+`data/aggregate/seed44_check.csv` and `data/aggregate/pdbbind_core_check.csv` are the per-case
+source data behind SI S14 and S15.
 
-| asset (tag `v1.0.0`) | contents | cases |
+Two archives are **not** here, because they are model output rather than code and total 70 MB:
+
+| asset (tag `v1.1.0`) | contents | cases |
 |---|---|---|
-| `D4_boltz2_poses.tar.gz` | Boltz-2, no-alignment and MSA arms | 450 |
-| `D4_chai1_poses.tar.gz` | Chai-1, canonical and ligand-order permutation, plus 6 invariance re-runs | 456 |
-| `D4_protenix_poses.tar.gz` | Protenix, canonical and ligand-order permutation | 450 |
+| `D4_predictions.tar.gz` | Boltz-2, no-alignment and full-alignment arms | 450 |
+| `D4_third_party_poses.tar.gz` | Chai-1 (canonical and ligand-order permutation, 456) and Protenix (canonical and ligand-order permutation, 450) | 906 |
 
-They are release assets, not repository history. Each unpacks under `runs/`, so
+They are prepared as release assets, not repository history. Each unpacks under `runs/`, so
 
 ```
-tar -xzf D4_boltz2_poses.tar.gz
-tar -xzf D4_chai1_poses.tar.gz
-tar -xzf D4_protenix_poses.tar.gz
+tar -xzf D4_predictions.tar.gz
+tar -xzf D4_third_party_poses.tar.gz
 ```
 
 beside a clone gives `runs/out`, `runs/out_msa`, `runs/chai_out` and `runs/protenix_out_msa`, which is
-the layout the scoring scripts walk. Checksums are in the release.
+the layout the scoring scripts walk. Checksums are in `SHA256SUMS`.
 
 ## Setup
 
@@ -97,6 +98,12 @@ sources, since they also draw the non-D4 panels.
 
 Most scripts print to stdout and write JSON into `data/aggregate/`; none needs a GPU, and none needs
 model weights.
+
+**Second benchmark (S15).** `pdbbind_core_prepare.py` builds YAML inputs from a local PDBbind
+v2013 core-set download; `pdbbind_core_run.sh` runs Boltz-2 at seed 42; `pdbbind_core_score.py`
+writes `pdbbind_core/rmsd.csv`. The raw PDBbind structures are not redistributed (PDBbind terms),
+so this path starts from a user-supplied `D4_PDBBIND` directory. The scored per-case table is
+`data/aggregate/pdbbind_core_check.csv`.
 
 ## What runs out of the box, and what does not
 

@@ -1,3 +1,4 @@
+import os
 """M1: crossover from a logistic interaction model, bootstrapped over cases."""
 import json
 from pathlib import Path
@@ -5,7 +6,7 @@ from pathlib import Path
 import numpy as np
 import statsmodels.api as sm
 
-ROOT = Path(r"C:\Users\CryoProbe\Documents\OpenScience\projects\Natrure文章\.worktrees\new-direction-isolated")
+ROOT = Path(os.environ.get("D4_ROOT", ".")).resolve()
 perf = json.loads((ROOT / "results/B_multimodel/per_case_accuracy.json").read_text())
 dose = {r["case"]: r["dose"] for r in json.loads(
     (ROOT / "results/D4_membership/exposure_dose.json").read_text())}

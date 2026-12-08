@@ -1,3 +1,4 @@
+import os
 """Does the date effect survive adjustment for dose?"""
 import json
 import math
@@ -6,7 +7,7 @@ from pathlib import Path
 import numpy as np
 from scipy.stats import fisher_exact
 
-ROOT = Path(r"C:\Users\CryoProbe\Documents\OpenScience\projects\Natrure文章\.worktrees\new-direction-isolated")
+ROOT = Path(os.environ.get("D4_ROOT", ".")).resolve()
 dose = {r["case"]: r["dose"] for r in json.loads(
     (ROOT / "results/D4_membership/exposure_dose.json").read_text())}
 dates = json.loads((ROOT / "results/D4_membership/release_dates_all.json").read_text())
